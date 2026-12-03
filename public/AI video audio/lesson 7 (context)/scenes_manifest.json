@@ -1,0 +1,97 @@
+{
+  "title": "What is Context in LLM?",
+  "generatedWith": "Google Gemini 3.8 Flash TTS",
+  "totalScenes": 9,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Scene 1",
+      "fileName": "scene_01_curious_scene_1.wav",
+      "emotion": "Curious",
+      "targetDuration": 10,
+      "actualDuration": 11,
+      "narration": "তুমি কি কখনো ভেবেছ, ChatGPT কীভাবে তোমার আগের প্রশ্ন মনে রেখে পরের প্রশ্নের উত্তর দেয়? এর পেছনে রয়েছে একটি গুরুত্বপূর্ণ Concept, যার নাম Context।",
+      "generated": true
+    },
+    {
+      "scene": 2,
+      "title": "Scene 2",
+      "fileName": "scene_02_explanatory_scene_2.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 15,
+      "actualDuration": 16,
+      "narration": "Large Language Model বা LLM-এর ক্ষেত্রে Context হলো সেই Information, যা Prompt-এর সঙ্গে Model-কে দেওয়া হয়। এর মধ্যে থাকতে পারে User-এর প্রশ্ন, আগের Conversation, System Instructions এবং প্রয়োজনীয় Supporting Documents।",
+      "generated": true
+    },
+    {
+      "scene": 3,
+      "title": "Scene 3",
+      "fileName": "scene_03_engaging_scene_3.wav",
+      "emotion": "Engaging",
+      "targetDuration": 15,
+      "actualDuration": 21,
+      "narration": "ধরো, তুমি আমাকে প্রশ্ন করলে, এটা কীভাবে কাজ করে? কিন্তু আমি জানি না তুমি কোন বিষয়টি নিয়ে কথা বলছ। এবার যদি তুমি আগে বলো, আমি একটি RAG-based Chatbot তৈরি করছি, তাহলে পরের প্রশ্নের অর্থ বুঝতে আমার সুবিধা হবে। আগের Information-টাই এখানে Context হিসেবে কাজ করছে।",
+      "generated": true
+    },
+    {
+      "scene": 4,
+      "title": "Scene 4",
+      "fileName": "scene_04_analytical_scene_4.wav",
+      "emotion": "Analytical",
+      "targetDuration": 15,
+      "actualDuration": 16,
+      "narration": "একটি AI Application-এ Context বিভিন্ন জায়গা থেকে আসতে পারে। যেমন User Prompt, Conversation History, System Instructions, Database এবং External Documents। একজন AI Engineer এই Information সংগ্রহ করে LLM-এর কাছে পাঠান।",
+      "generated": true
+    },
+    {
+      "scene": 5,
+      "title": "Scene 5",
+      "fileName": "scene_05_educational_scene_5.wav",
+      "emotion": "Educational",
+      "targetDuration": 15,
+      "actualDuration": 15,
+      "narration": "এবার আসি Context Window-তে। Context Window হলো Model একবারে যে পরিমাণ Token Input হিসেবে গ্রহণ করতে এবং Generation-এর সময় বিবেচনায় রাখতে পারে, তার সীমা। প্রতিটি Model-এর Context Window Capacity আলাদা হতে পারে।",
+      "generated": true
+    },
+    {
+      "scene": 6,
+      "title": "Scene 6",
+      "fileName": "scene_06_explanatory_scene_6.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 15,
+      "actualDuration": 15,
+      "narration": "Context এবং Memory কিন্তু এক জিনিস নয়। Context হলো বর্তমান Request-এর সঙ্গে Model-কে দেওয়া Information। আর Memory হলো ভবিষ্যতে ব্যবহারের জন্য সংরক্ষিত Information, যা প্রয়োজন অনুযায়ী আবার Context-এর অংশ হতে পারে।",
+      "generated": true
+    },
+    {
+      "scene": 7,
+      "title": "Scene 7",
+      "fileName": "scene_07_professional_scene_7.wav",
+      "emotion": "Professional",
+      "targetDuration": 15,
+      "actualDuration": 17,
+      "narration": "একজন Software Engineer হিসেবে আমরা API Request-এর মাধ্যমে Backend-এ Data পাঠাই। ঠিক একইভাবে AI Application-এ প্রয়োজনীয় Context তৈরি করে LLM-কে পাঠাতে হয়। এটি ভালোভাবে পরিচালনা করতে না পারলে AI-এর Response ভুল বা Irrelevant হতে পারে।",
+      "generated": true
+    },
+    {
+      "scene": 8,
+      "title": "Scene 8",
+      "fileName": "scene_08_inspirational_scene_8.wav",
+      "emotion": "Inspirational",
+      "targetDuration": 15,
+      "actualDuration": 14,
+      "narration": "একজন AI Engineer হিসেবে তোমাকে Context Management, Tokenization, Context Window এবং Context Engineering শিখতে হবে। কারণ Advanced RAG System এবং AI Agent তৈরি করতে এই Knowledge অত্যন্ত গুরুত্বপূর্ণ।",
+      "generated": true
+    },
+    {
+      "scene": 9,
+      "title": "Scene 9",
+      "fileName": "scene_09_energetic_scene_9.wav",
+      "emotion": "Energetic",
+      "targetDuration": 10,
+      "actualDuration": 12,
+      "narration": "আজকের মতো এতটুকুই। পরবর্তী Lesson-এ আমরা শিখব Tokenization কী এবং LLM কীভাবে Text-কে Token-এ Convert করে। AI Engineering শেখার এই Journey-তে সঙ্গে থাকো।",
+      "generated": true
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "title": "Understanding Sampling Parameters in LLM",
+  "generatedWith": "Google Gemini 3.8 Flash TTS",
+  "totalScenes": 9,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Scene 1",
+      "fileName": "scene_01_curious_scene_1.wav",
+      "emotion": "Curious",
+      "targetDuration": 12,
+      "actualDuration": 14,
+      "narration": "তুমি যখন ChatGPT-কে কোনো প্রশ্ন করো, তখন কি কখনো ভেবেছ, ChatGPT কীভাবে সিদ্ধান্ত নেয় পরবর্তী শব্দটি কী হবে? কেন কখনো একই প্রশ্নের ভিন্ন উত্তর পাওয়া যায়? এর পেছনে রয়েছে Sampling Parameters।",
+      "generated": true
+    },
+    {
+      "scene": 2,
+      "title": "Scene 2",
+      "fileName": "scene_02_explanatory_scene_2.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 15,
+      "actualDuration": 12,
+      "narration": "Sampling Parameters হলো কিছু Configuration, যা Large Language Model-এর Text Generation প্রক্রিয়াকে নিয়ন্ত্রণ করে। বিশেষ করে Model কীভাবে পরবর্তী Token নির্বাচন করবে, সেটিকে প্রভাবিত করে।",
+      "generated": true
+    },
+    {
+      "scene": 3,
+      "title": "Scene 3",
+      "fileName": "scene_03_analytical_scene_3.wav",
+      "emotion": "Analytical",
+      "targetDuration": 15,
+      "actualDuration": 17,
+      "narration": "ধরো, Model-এর কাছে পরবর্তী Token হিসেবে চারটি সম্ভাবনা রয়েছে। Bright-এর Probability চল্লিশ শতাংশ, Exciting ত্রিশ শতাংশ, Promising বিশ শতাংশ এবং Challenging দশ শতাংশ। এখন কোন Token নির্বাচন হবে, তা Sampling Strategy-এর ওপর নির্ভর করতে পারে।",
+      "generated": true
+    },
+    {
+      "scene": 4,
+      "title": "Scene 4",
+      "fileName": "scene_04_educational_scene_4.wav",
+      "emotion": "Educational",
+      "targetDuration": 18,
+      "actualDuration": 17,
+      "narration": "প্রথম গুরুত্বপূর্ণ Parameter হলো Temperature। এটি Token Selection-এর Randomness নিয়ন্ত্রণ করে। Low Temperature সাধারণত আরও Predictable Output তৈরি করে। অন্যদিকে High Temperature Output-কে আরও Diverse এবং Creative করতে পারে। তবে বেশি Temperature মানেই ভালো Output নয়।",
+      "generated": true
+    },
+    {
+      "scene": 5,
+      "title": "Scene 5",
+      "fileName": "scene_05_explanatory_scene_5.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 17,
+      "actualDuration": 15,
+      "narration": "দ্বিতীয়টি হলো Top-K Sampling। এখানে K নির্ধারণ করে কতগুলো সম্ভাব্য Token-এর মধ্যে থেকে Model পরবর্তী Token নির্বাচন করতে পারবে। যেমন Top-K যদি তিন হয়, তাহলে সবচেয়ে সম্ভাবনাময় তিনটি Token Candidate হিসেবে থাকবে।",
+      "generated": true
+    },
+    {
+      "scene": 6,
+      "title": "Scene 6",
+      "fileName": "scene_06_analytical_scene_6.wav",
+      "emotion": "Analytical",
+      "targetDuration": 17,
+      "actualDuration": 18,
+      "narration": "তৃতীয়টি হলো Top-P Sampling, যাকে Nucleus Sampling-ও বলা হয়। এখানে Model Cumulative Probability অনুযায়ী Candidate Token নির্বাচন করে। যেমন Top-P যদি শূন্য দশমিক নয় হয়, তাহলে মোট Probability নব্বই শতাংশ পূরণ করার মতো Candidate Token বিবেচনা করা হবে।",
+      "generated": true
+    },
+    {
+      "scene": 7,
+      "title": "Scene 7",
+      "fileName": "scene_07_educational_scene_7.wav",
+      "emotion": "Educational",
+      "targetDuration": 16,
+      "actualDuration": 16,
+      "narration": "এছাড়াও রয়েছে Frequency Penalty, Presence Penalty এবং Max Output Tokens। এগুলো Repeated Token ব্যবহার এবং Output-এর দৈর্ঘ্য নিয়ন্ত্রণের মতো কাজে ব্যবহৃত হয়। তবে মনে রাখবে, সব AI Provider একই Parameter Support করে না।",
+      "generated": true
+    },
+    {
+      "scene": 8,
+      "title": "Scene 8",
+      "fileName": "scene_08_inspirational_scene_8.wav",
+      "emotion": "Inspirational",
+      "targetDuration": 15,
+      "actualDuration": 18,
+      "narration": "একজন AI Engineer হিসেবে আমাদের বুঝতে হবে কখন Low Temperature ব্যবহার করতে হবে, কখন Creative Output প্রয়োজন এবং কীভাবে Model-এর Response Behaviour নিয়ন্ত্রণ করতে হবে। কারণ একটি ভালো AI Application তৈরি করতে শুধু ভালো Model নয়, সঠিক Configuration-ও প্রয়োজন।",
+      "generated": true
+    },
+    {
+      "scene": 9,
+      "title": "Scene 9",
+      "fileName": "scene_09_engaging_scene_9.wav",
+      "emotion": "Engaging",
+      "targetDuration": 10,
+      "actualDuration": 10,
+      "narration": "তুমি কি আগে Temperature, Top-K অথবা Top-P ব্যবহার করেছ? কমেন্টে জানাও। আর AI Engineering-এর পরবর্তী Lesson শিখতে আমাদের সঙ্গে থাকো।",
+      "generated": true
+    }
+  ]
+}

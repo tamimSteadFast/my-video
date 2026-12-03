@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:14,000
+তুমি কি কখনো লক্ষ্য করেছ, ChatGPT-কে একই প্রশ্ন করলে কখনো একই ধরনের উত্তর দেয়, আবার কখনো সম্পূর্ণ ভিন্ন উত্তর তৈরি করে? এর পেছনে একটি গুরুত্বপূর্ণ Parameter কাজ করতে পারে। যার নাম Temperature!
+
+2
+00:00:14,000 --> 00:00:31,000
+Temperature হলো Large Language Model-এর একটি Sampling Parameter। এটি পরবর্তী Token নির্বাচন করার সময় Probability Distribution-এর Randomness নিয়ন্ত্রণ করে। সহজভাবে বললে, AI কতটা Predictable অথবা Creative Response তৈরি করবে, তা নিয়ন্ত্রণ করতে সাহায্য করে।
+
+3
+00:00:31,000 --> 00:00:46,000
+যখন Temperature কম থাকে, যেমন Zero Point Two, তখন Probability Distribution আরও Sharp হয়। ফলে বেশি সম্ভাবনাময় Token নির্বাচিত হওয়ার প্রবণতা বাড়ে। তাই Output সাধারণত বেশি Focused এবং Predictable হয়।
+
+4
+00:00:46,000 --> 00:01:00,000
+অন্যদিকে Temperature বেশি হলে Probability Distribution তুলনামূলক Flat হয়। ফলে কম সম্ভাবনাময় Token-ও নির্বাচিত হতে পারে। এতে Response আরও Diverse এবং Creative হওয়ার সুযোগ তৈরি হয়।
+
+5
+00:01:00,000 --> 00:01:12,000
+উদাহরণ হিসেবে, Technical Question Answering-এর জন্য আমরা Low Temperature ব্যবহার করতে পারি। আর Creative Story Writing অথবা Brainstorming-এর জন্য তুলনামূলক High Temperature ব্যবহার করতে পারি।
+
+6
+00:01:12,000 --> 00:01:25,000
+একজন AI Engineer হিসেবে আমরা LLM API Request-এর মধ্যে Temperature Parameter Configure করে Model-এর Generation Behaviour নিয়ন্ত্রণ করতে পারি। তবে মনে রাখতে হবে, সব Model একই Temperature Range Support করে না।
+
+7
+00:01:25,000 --> 00:01:37,000
+তাই Temperature শুধু একটি সংখ্যা নয়। এটি আমাদের AI Application-এর Output Behaviour নিয়ন্ত্রণ করার একটি গুরুত্বপূর্ণ Tool। পরবর্তী Lesson-এ আমরা শিখব Top-K এবং Top-P Sampling।
+

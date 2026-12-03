@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:11,000
+তুমি কি কখনো ভেবেছ, ChatGPT কীভাবে তোমার আগের প্রশ্ন মনে রেখে পরের প্রশ্নের উত্তর দেয়? এর পেছনে রয়েছে একটি গুরুত্বপূর্ণ Concept, যার নাম Context।
+
+2
+00:00:11,000 --> 00:00:27,000
+Large Language Model বা LLM-এর ক্ষেত্রে Context হলো সেই Information, যা Prompt-এর সঙ্গে Model-কে দেওয়া হয়। এর মধ্যে থাকতে পারে User-এর প্রশ্ন, আগের Conversation, System Instructions এবং প্রয়োজনীয় Supporting Documents।
+
+3
+00:00:27,000 --> 00:00:48,000
+ধরো, তুমি আমাকে প্রশ্ন করলে, এটা কীভাবে কাজ করে? কিন্তু আমি জানি না তুমি কোন বিষয়টি নিয়ে কথা বলছ। এবার যদি তুমি আগে বলো, আমি একটি RAG-based Chatbot তৈরি করছি, তাহলে পরের প্রশ্নের অর্থ বুঝতে আমার সুবিধা হবে। আগের Information-টাই এখানে Context হিসেবে কাজ করছে।
+
+4
+00:00:48,000 --> 00:01:04,000
+একটি AI Application-এ Context বিভিন্ন জায়গা থেকে আসতে পারে। যেমন User Prompt, Conversation History, System Instructions, Database এবং External Documents। একজন AI Engineer এই Information সংগ্রহ করে LLM-এর কাছে পাঠান।
+
+5
+00:01:04,000 --> 00:01:19,000
+এবার আসি Context Window-তে। Context Window হলো Model একবারে যে পরিমাণ Token Input হিসেবে গ্রহণ করতে এবং Generation-এর সময় বিবেচনায় রাখতে পারে, তার সীমা। প্রতিটি Model-এর Context Window Capacity আলাদা হতে পারে।
+
+6
+00:01:19,000 --> 00:01:34,000
+Context এবং Memory কিন্তু এক জিনিস নয়। Context হলো বর্তমান Request-এর সঙ্গে Model-কে দেওয়া Information। আর Memory হলো ভবিষ্যতে ব্যবহারের জন্য সংরক্ষিত Information, যা প্রয়োজন অনুযায়ী আবার Context-এর অংশ হতে পারে।
+
+7
+00:01:34,000 --> 00:01:51,000
+একজন Software Engineer হিসেবে আমরা API Request-এর মাধ্যমে Backend-এ Data পাঠাই। ঠিক একইভাবে AI Application-এ প্রয়োজনীয় Context তৈরি করে LLM-কে পাঠাতে হয়। এটি ভালোভাবে পরিচালনা করতে না পারলে AI-এর Response ভুল বা Irrelevant হতে পারে।
+
+8
+00:01:51,000 --> 00:02:05,000
+একজন AI Engineer হিসেবে তোমাকে Context Management, Tokenization, Context Window এবং Context Engineering শিখতে হবে। কারণ Advanced RAG System এবং AI Agent তৈরি করতে এই Knowledge অত্যন্ত গুরুত্বপূর্ণ।
+
+9
+00:02:05,000 --> 00:02:17,000
+আজকের মতো এতটুকুই। পরবর্তী Lesson-এ আমরা শিখব Tokenization কী এবং LLM কীভাবে Text-কে Token-এ Convert করে। AI Engineering শেখার এই Journey-তে সঙ্গে থাকো।
+

@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:13,000
+ধরো, তুমি ChatGPT-কে একটি প্রশ্ন করলে। এখন ChatGPT কীভাবে সিদ্ধান্ত নেয়, পরবর্তী কোন Word বা Token-টি Generate করবে? এই সিদ্ধান্ত নেওয়ার একটি গুরুত্বপূর্ণ Technique হলো Top-P Sampling।
+
+2
+00:00:13,000 --> 00:00:24,000
+Top-P Sampling-কে Nucleus Sampling-ও বলা হয়। এটি একটি Decoding Strategy, যেখানে Language Model সবচেয়ে বেশি Probability থাকা Token-গুলো থেকে একটি Candidate Group তৈরি করে।
+
+3
+00:00:24,000 --> 00:00:41,000
+ধরো, একটি Model পরবর্তী Token হিসেবে AI-এর Probability দিল 40 Percent, Technology 25 Percent, Machine 15 Percent এবং Computer 10 Percent। এখন আমরা Top-P সেট করলাম 0.70।
+
+4
+00:00:41,000 --> 00:01:02,000
+এখন Model সবচেয়ে বেশি Probability থেকে শুরু করে Cumulative Probability হিসাব করবে। প্রথম Token-এর Probability 40 Percent। দ্বিতীয় Token যোগ করলে 65 Percent। তৃতীয় Token যোগ করলে 80 Percent। যা আমাদের নির্ধারিত 70 Percent Threshold অতিক্রম করেছে। তাই প্রথম তিনটি Token Candidate Group-এ থাকবে।
+
+5
+00:01:02,000 --> 00:01:17,000
+এখানেই Top-P-এর বিশেষত্ব। Candidate Token-এর সংখ্যা Fixed নয়। Probability Distribution অনুযায়ী এটি Dynamically পরিবর্তিত হয়। এরপর Selected Token-গুলোর Probability Normalize করে একটি Token Sample করা হয়।
+
+6
+00:01:17,000 --> 00:01:32,000
+এখন Top-K এবং Top-P-এর পার্থক্য বুঝি। Top-K নির্দিষ্ট সংখ্যক Candidate Token নির্বাচন করে। যেমন K সমান 3 হলে সবসময় তিনটি Token থাকবে। কিন্তু Top-P নির্দিষ্ট Cumulative Probability অনুযায়ী Candidate নির্বাচন করে।
+
+7
+00:01:32,000 --> 00:01:45,000
+সাধারণত Low Top-P ব্যবহার করলে Output বেশি Focused হয়। Medium Value Creativity এবং Coherence-এর মধ্যে Balance তৈরি করতে পারে। আর High Top-P তুলনামূলক বেশি Diversity তৈরি করতে পারে।
+
+8
+00:01:45,000 --> 00:01:58,000
+একজন AI Engineer হিসেবে Top-P বোঝা গুরুত্বপূর্ণ। কারণ Chatbot, Content Generation এবং Conversational AI Application তৈরি করার সময় আমাদের প্রয়োজন অনুযায়ী Sampling Parameters Configure করতে হয়।
+
+9
+00:01:58,000 --> 00:02:10,000
+আজকের মতো এতটুকুই। এখন তোমার কাছে প্রশ্ন, Top-K এবং Top-P-এর মধ্যে কোনটি বেশি Flexible? কমেন্টে উত্তর জানাও। পরবর্তী AI Engineering Lesson-এ আবার দেখা হবে।
+

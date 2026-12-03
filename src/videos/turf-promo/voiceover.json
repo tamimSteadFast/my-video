@@ -1,0 +1,232 @@
+{
+  "title": "How Smart Turf Management Solves a Turf Owner's Daily Problems",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "totalFrames": 6211,
+  "totalDurationSec": 103.52,
+  "scenes": [
+    {
+      "scene": 1,
+      "id": "phone-chaos",
+      "emotion": "Relatable",
+      "startFrame": 0,
+      "endFrame": 649,
+      "durationInFrames": 649,
+      "audioFile": "Turf/scene_01_relatable_scene_1.wav",
+      "audioDurationSec": 10.22,
+      "audioOffsetFrames": 12,
+      "narration": "সন্ধ্যা নামলেই একজন Turf Owner-এর ফোন থামে না। \"ভাই, আজ রাত ৮টায় স্লট ফাঁকা আছে?\"—একই প্রশ্নের উত্তর দিতে দিতেই পুরো দিন কেটে যায়।",
+      "phrases": [
+        {
+          "startSec": 0.0,
+          "endSec": 3.4,
+          "text": "সন্ধ্যা নামলেই একজন Turf Owner-এর ফোন থামে না।"
+        },
+        {
+          "startSec": 3.4,
+          "endSec": 6.8,
+          "text": "\"ভাই, আজ রাত ৮টায় স্লট ফাঁকা আছে?\""
+        },
+        {
+          "startSec": 6.8,
+          "endSec": 10.22,
+          "text": "একই প্রশ্নের উত্তর দিতে দিতেই পুরো দিন কেটে যায়।"
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "id": "double-booking",
+      "emotion": "Concerned",
+      "startFrame": 649,
+      "endFrame": 1238,
+      "durationInFrames": 589,
+      "audioFile": "Turf/scene_02_concerned_scene_2.wav",
+      "audioDurationSec": 9.12,
+      "audioOffsetFrames": 18,
+      "narration": "খাতা বা Spreadsheet-এ হিসাব রাখতে গিয়ে প্রায়ই হয় Double Booking। কখনো দুই টিম একসাথে মাঠে চলে আসে, আবার কখনো Off-peak Slot ফাঁকা পড়ে থাকে।",
+      "phrases": [
+        {
+          "startSec": 0.0,
+          "endSec": 3.5,
+          "text": "খাতা বা Spreadsheet-এ হিসাব রাখতে গিয়ে প্রায়ই হয় Double Booking।"
+        },
+        {
+          "startSec": 3.5,
+          "endSec": 6.4,
+          "text": "কখনো দুই টিম একসাথে মাঠে চলে আসে,"
+        },
+        {
+          "startSec": 6.4,
+          "endSec": 9.12,
+          "text": "আবার কখনো Off-peak Slot ফাঁকা পড়ে থাকে।"
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "id": "live-slots",
+      "emotion": "Hopeful",
+      "startFrame": 1238,
+      "endFrame": 2080,
+      "durationInFrames": 842,
+      "audioFile": "Turf/scene_03_hopeful_scene_3.wav",
+      "audioDurationSec": 13.33,
+      "audioOffsetFrames": 18,
+      "narration": "এখন ভাবুন, Player-রা নিজেরাই বাংলা বা ইংরেজিতে Live Slot Availability দেখতে পারছে। পছন্দের Pitch আর সময় বেছে নিলেই System-এ Slot Lock হয়ে যায়—Double Booking-এর কোনো সুযোগই নেই।",
+      "phrases": [
+        {
+          "startSec": 0.0,
+          "endSec": 4.6,
+          "text": "এখন ভাবুন, Player-রা নিজেরাই বাংলা বা ইংরেজিতে Live Slot Availability দেখতে পারছে।"
+        },
+        {
+          "startSec": 4.6,
+          "endSec": 9.4,
+          "text": "পছন্দের Pitch আর সময় বেছে নিলেই System-এ Slot Lock হয়ে যায়—"
+        },
+        {
+          "startSec": 9.4,
+          "endSec": 13.33,
+          "text": "Double Booking-এর কোনো সুযোগই নেই।"
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "id": "payment-ticket",
+      "emotion": "Clear",
+      "startFrame": 2080,
+      "endFrame": 2984,
+      "durationInFrames": 904,
+      "audioFile": "Turf/scene_04_clear_scene_4.wav",
+      "audioDurationSec": 14.37,
+      "audioOffsetFrames": 18,
+      "narration": "bKash বা Nagad-এর ভুয়া Screenshot নিয়ে আর চিন্তা নেই। Player Advance পাঠিয়ে TrxID সাবমিট করলে Staff শুধু Payment Queue-তে Amount ম্যাচ করে Confirm করবে—আর সাথে সাথেই তৈরি হবে QR Match Ticket।",
+      "phrases": [
+        {
+          "startSec": 0.0,
+          "endSec": 4.2,
+          "text": "bKash বা Nagad-এর ভুয়া Screenshot নিয়ে আর চিন্তা নেই।"
+        },
+        {
+          "startSec": 4.2,
+          "endSec": 10.2,
+          "text": "Player Advance পাঠিয়ে TrxID সাবমিট করলে Staff শুধু Payment Queue-তে Amount ম্যাচ করে Confirm করবে—"
+        },
+        {
+          "startSec": 10.2,
+          "endSec": 14.37,
+          "text": "আর সাথে সাথেই তৈরি হবে QR Match Ticket।"
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "id": "waitlist-ai",
+      "emotion": "Engaging",
+      "startFrame": 2984,
+      "endFrame": 3774,
+      "durationInFrames": 790,
+      "audioFile": "Turf/scene_05_engaging_scene_5.wav",
+      "audioDurationSec": 12.46,
+      "audioOffsetFrames": 18,
+      "narration": "কোনো Slot ফুল থাকলে Waitlist-এ থাকা Player-রা অটোমেটিক নোটিফিকেশন পায়। আর 24/7 AI Support Assistant Player-দের প্রশ্নের উত্তর দেয়, প্রয়োজনে Staff-এর কাছে Handover করে দেয়।",
+      "phrases": [
+        {
+          "startSec": 0.0,
+          "endSec": 5.0,
+          "text": "কোনো Slot ফুল থাকলে Waitlist-এ থাকা Player-রা অটোমেটিক নোটিফিকেশন পায়।"
+        },
+        {
+          "startSec": 5.0,
+          "endSec": 9.4,
+          "text": "আর 24/7 AI Support Assistant Player-দের প্রশ্নের উত্তর দেয়,"
+        },
+        {
+          "startSec": 9.4,
+          "endSec": 12.46,
+          "text": "প্রয়োজনে Staff-এর কাছে Handover করে দেয়।"
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "id": "today-roles",
+      "emotion": "Confident",
+      "startFrame": 3774,
+      "endFrame": 4638,
+      "durationInFrames": 864,
+      "audioFile": "Turf/scene_06_confident_scene_6.wav",
+      "audioDurationSec": 13.7,
+      "audioOffsetFrames": 18,
+      "narration": "মাঠে থাকা Front Desk Staff Today Board থেকেই Walk-in Booking, Cash Collection আর WhatsApp Kickoff Reminder সামলাতে পারে। আর Owner, Manager ও Staff-এর জন্য আছে আলাদা Role-based Permission ও Activity Log।",
+      "phrases": [
+        {
+          "startSec": 0.0,
+          "endSec": 7.4,
+          "text": "মাঠে থাকা Front Desk Staff Today Board থেকেই Walk-in Booking, Cash Collection আর WhatsApp Kickoff Reminder সামলাতে পারে।"
+        },
+        {
+          "startSec": 7.4,
+          "endSec": 13.7,
+          "text": "আর Owner, Manager ও Staff-এর জন্য আছে আলাদা Role-based Permission ও Activity Log।"
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "id": "reports-heatmap",
+      "emotion": "Analytical",
+      "startFrame": 4638,
+      "endFrame": 5482,
+      "durationInFrames": 844,
+      "audioFile": "Turf/scene_07_analytical_scene_7.wav",
+      "audioDurationSec": 13.36,
+      "audioOffsetFrames": 18,
+      "narration": "Customer CRM, Weekly Recurring Booking, Tournament Enquiry, আর Occupancy Heatmap—সব এক জায়গায় থাকায় Owner সহজেই বুঝতে পারেন কোন সময়ে চাহিদা বেশি আর কীভাবে আয় বাড়ানো যায়।",
+      "phrases": [
+        {
+          "startSec": 0.0,
+          "endSec": 6.4,
+          "text": "Customer CRM, Weekly Recurring Booking, Tournament Enquiry, আর Occupancy Heatmap—"
+        },
+        {
+          "startSec": 6.4,
+          "endSec": 13.36,
+          "text": "সব এক জায়গায় থাকায় Owner সহজেই বুঝতে পারেন কোন সময়ে চাহিদা বেশি আর কীভাবে আয় বাড়ানো যায়।"
+        }
+      ]
+    },
+    {
+      "scene": 8,
+      "id": "calm-outro",
+      "emotion": "Inspirational",
+      "startFrame": 5482,
+      "endFrame": 6211,
+      "durationInFrames": 729,
+      "audioFile": "Turf/scene_08_inspirational_scene_8.wav",
+      "audioDurationSec": 11.41,
+      "audioOffsetFrames": 18,
+      "narration": "সঠিক System মানে শুধু Software নয়—একজন Turf Owner-এর জন্য এটা হলো নিশ্চিন্ত মন, স্বচ্ছ হিসাব, আর নিজের Turf Business-কে বড় করার আসল শক্তি।",
+      "phrases": [
+        {
+          "startSec": 0.0,
+          "endSec": 4.0,
+          "text": "সঠিক System মানে শুধু Software নয়—"
+        },
+        {
+          "startSec": 4.0,
+          "endSec": 8.0,
+          "text": "একজন Turf Owner-এর জন্য এটা হলো নিশ্চিন্ত মন, স্বচ্ছ হিসাব,"
+        },
+        {
+          "startSec": 8.0,
+          "endSec": 11.41,
+          "text": "আর নিজের Turf Business-কে বড় করার আসল শক্তি।"
+        }
+      ]
+    }
+  ]
+}

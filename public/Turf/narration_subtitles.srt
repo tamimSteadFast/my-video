@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:10,000
+সন্ধ্যা নামলেই একজন Turf Owner-এর ফোন থামে না। "ভাই, আজ রাত ৮টায় স্লট ফাঁকা আছে?"—একই প্রশ্নের উত্তর দিতে দিতেই পুরো দিন কেটে যায়।
+
+2
+00:00:10,000 --> 00:00:19,000
+খাতা বা Spreadsheet-এ হিসাব রাখতে গিয়ে প্রায়ই হয় Double Booking। কখনো দুই টিম একসাথে মাঠে চলে আসে, আবার কখনো Off-peak Slot ফাঁকা পড়ে থাকে।
+
+3
+00:00:19,000 --> 00:00:32,000
+এখন ভাবুন, Player-রা নিজেরাই বাংলা বা ইংরেজিতে Live Slot Availability দেখতে পারছে। পছন্দের Pitch আর সময় বেছে নিলেই System-এ Slot Lock হয়ে যায়—Double Booking-এর কোনো সুযোগই নেই।
+
+4
+00:00:32,000 --> 00:00:47,000
+bKash বা Nagad-এর ভুয়া Screenshot নিয়ে আর চিন্তা নেই। Player Advance পাঠিয়ে TrxID সাবমিট করলে Staff শুধু Payment Queue-তে Amount ম্যাচ করে Confirm করবে—আর সাথে সাথেই তৈরি হবে QR Match Ticket।
+
+5
+00:00:47,000 --> 00:01:00,000
+কোনো Slot ফুল থাকলে Waitlist-এ থাকা Player-রা অটোমেটিক নোটিফিকেশন পায়। আর 24/7 AI Support Assistant Player-দের প্রশ্নের উত্তর দেয়, প্রয়োজনে Staff-এর কাছে Handover করে দেয়।
+
+6
+00:01:00,000 --> 00:01:14,000
+মাঠে থাকা Front Desk Staff Today Board থেকেই Walk-in Booking, Cash Collection আর WhatsApp Kickoff Reminder সামলাতে পারে। আর Owner, Manager ও Staff-এর জন্য আছে আলাদা Role-based Permission ও Activity Log।
+
+7
+00:01:14,000 --> 00:01:28,000
+Customer CRM, Weekly Recurring Booking, Tournament Enquiry, আর Occupancy Heatmap—সব এক জায়গায় থাকায় Owner সহজেই বুঝতে পারেন কোন সময়ে চাহিদা বেশি আর কীভাবে আয় বাড়ানো যায়।
+
+8
+00:01:28,000 --> 00:01:40,000
+সঠিক System মানে শুধু Software নয়—একজন Turf Owner-এর জন্য এটা হলো নিশ্চিন্ত মন, স্বচ্ছ হিসাব, আর নিজের Turf Business-কে বড় করার আসল শক্তি।
+
