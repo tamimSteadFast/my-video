@@ -62,7 +62,11 @@
     "render:lesson7:youtube-4k": "remotion render LlmContextLesson7YouTube4K out/lesson-7/llm-context-youtube-4k-3840x2160.mp4 --codec=h264",
     "render:lesson8:reels": "remotion render SamplingParametersLesson8Reels out/lesson-8/sampling-parameters-reels-1080x1920.mp4 --codec=h264",
     "render:lesson9:reels": "remotion render TemperatureLesson9Reels out/lesson-9/temperature-lesson-9-reels-1080x1920.mp4 --codec=h264",
-    "render:lesson10:reels": "remotion render TopKLesson10Reels out/lesson-10/top-k-lesson-10-reels-1080x1920.mp4 --codec=h264"
+    "render:lesson10:reels": "remotion render TopKLesson10Reels out/lesson-10/top-k-lesson-10-reels-1080x1920.mp4 --codec=h264",
+    "render:lesson11:reels": "remotion render TopPLesson11Reels out/lesson-11/top-p-lesson-11-reels-1080x1920.mp4 --codec=h264",
+    "render:lesson12:reels": "remotion render RepetitionPenaltiesLesson12Reels out/lesson-12/repetition-penalties-lesson-12-reels-1080x1920.mp4 --codec=h264",
+    "render:lesson13:reels": "remotion render EmbeddingsLesson13Reels out/lesson-13/embeddings-lesson-13-reels-1080x1920.mp4 --codec=h264",
+    "render:lesson14:reels": "remotion render TrainingLesson14Reels out/lesson-14/training-lesson-14-reels-1080x1920.mp4 --codec=h264"
   },
   "allowScripts": {
     "esbuild": false

@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:12,000
+তুমি কি কখনো লক্ষ্য করেছ, ChatGPT মাঝে মাঝে একই কথা বারবার Repeat করে? কেন এমন হয়? আর কীভাবে এই সমস্যা কমানো যায়? আজকে আমরা জানব Repetition Penalties সম্পর্কে।
+
+2
+00:00:12,000 --> 00:00:27,000
+Repetition Penalties হলো LLM-এর এমন কিছু Generation Parameter, যেগুলো একই Token বা শব্দ বারবার Generate হওয়ার প্রবণতা নিয়ন্ত্রণ করতে সাহায্য করে। এর দুটি গুরুত্বপূর্ণ Parameter হলো Frequency Penalty এবং Presence Penalty।
+
+3
+00:00:27,000 --> 00:00:41,000
+প্রথমে বুঝি Frequency Penalty। এটি কোনো Token কতবার ব্যবহার হয়েছে তার ওপর ভিত্তি করে Penalty প্রয়োগ করে। অর্থাৎ একটি শব্দ যত বেশি Repeat হবে, সেটি আবার Generate হওয়ার Probability কমতে পারে।
+
+4
+00:00:41,000 --> 00:01:00,000
+এবার আসি Presence Penalty-তে। এটি Token কতবার ব্যবহার হয়েছে সেটি বিবেচনা করে না। বরং Token আগে একবার হলেও ব্যবহার হয়েছে কি না, সেটি বিবেচনা করে। অর্থাৎ Token একবার অথবা দশবার ব্যবহার হলেও একই Presence Penalty প্রযোজ্য হয়।
+
+5
+00:01:00,000 --> 00:01:14,000
+তাহলে Frequency এবং Presence Penalty-এর মধ্যে পার্থক্য কী? Frequency Penalty নির্ভর করে Token-এর Usage Count-এর ওপর। অন্যদিকে Presence Penalty নির্ভর করে Token আগে উপস্থিত ছিল কি না তার ওপর।
+
+6
+00:01:14,000 --> 00:01:30,000
+ধরো, তুমি একটি AI Blog Writer তৈরি করছ। সেখানে একই শব্দ অপ্রয়োজনীয়ভাবে বারবার ব্যবহার হচ্ছে। Frequency Penalty ব্যবহার করে এই Repetition কমাতে পারো। আর Presence Penalty ব্যবহার করে আগে ব্যবহৃত শব্দ পুনরায় আসার প্রবণতা কমাতে পারো।
+
+7
+00:01:30,000 --> 00:01:41,000
+তবে মনে রাখবে, বেশি Penalty মানেই ভালো Output নয়। অতিরিক্ত Penalty দিলে Response অস্বাভাবিক হতে পারে এবং প্রয়োজনীয় Technical Term ব্যবহারেও সমস্যা তৈরি হতে পারে।
+
+8
+00:01:41,000 --> 00:01:58,000
+একজন AI Engineer হিসেবে আমাদের কাজ শুধু LLM API ব্যবহার করা নয়। বরং Application-এর প্রয়োজন অনুযায়ী সঠিক Generation Parameter Configure করে Reliable AI Application তৈরি করা। পরবর্তী Lesson-এ আমরা আরও একটি গুরুত্বপূর্ণ AI Engineering Concept শিখব।
+

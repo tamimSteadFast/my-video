@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:12,000
+তুমি কি কখনো ভেবেছ, ChatGPT কীভাবে নতুন নতুন বিষয় শিখে? অথবা একটি Machine Learning Model কীভাবে Data থেকে Pattern খুঁজে বের করে? এই পুরো Learning Process-এর একটি গুরুত্বপূর্ণ অংশ হলো Training।
+
+2
+00:00:12,000 --> 00:00:27,000
+Training হলো এমন একটি Process, যেখানে আমরা Machine Learning Model-কে একটি Dataset প্রদান করি। Model সেই Data বিশ্লেষণ করে বিভিন্ন Pattern শেখে এবং ভবিষ্যতে নতুন Data সম্পর্কে Prediction তৈরি করতে সক্ষম হয়।
+
+3
+00:00:27,000 --> 00:00:43,000
+ধরো, আমরা একটি Model-কে Cat এবং Dog চিনতে শেখাতে চাই। এজন্য আমরা Model-কে হাজার হাজার Cat এবং Dog-এর ছবি দেব। প্রতিটি ছবির সঙ্গে সঠিক Label থাকবে। এই Data ব্যবহার করেই Model শেখার প্রক্রিয়া শুরু করবে।
+
+4
+00:00:43,000 --> 00:00:57,000
+প্রথমে Model একটি Input গ্রহণ করে Prediction তৈরি করবে। এরপর সেই Prediction-এর সঙ্গে Actual Result তুলনা করা হবে। যদি Model ভুল Prediction করে, তাহলে সেই ভুল পরিমাপ করার জন্য Loss Function ব্যবহার করা হয়।
+
+5
+00:00:57,000 --> 00:01:11,000
+এখন Model তার Internal Parameters বা Weights Update করবে। এই কাজের জন্য Gradient Descent-এর মতো Optimization Algorithm ব্যবহার করা হয়। এর মূল উদ্দেশ্য হলো Model-এর Loss কমিয়ে Prediction আরও Accurate করা।
+
+6
+00:01:11,000 --> 00:01:26,000
+এই পুরো Process একবার করেই শেষ হয়ে যায় না। Model বারবার Dataset থেকে Data গ্রহণ করে, Prediction তৈরি করে, Loss Calculate করে এবং Parameters Update করে। পুরো Dataset একবার Process করাকে বলা হয় একটি Epoch।
+
+7
+00:01:26,000 --> 00:01:39,000
+তবে Training-এর আসল উদ্দেশ্য শুধু Training Data মুখস্থ করা নয়। বরং Model যেন নতুন এবং আগে কখনো না দেখা Data থেকেও সঠিক Prediction করতে পারে। এই সক্ষমতাকে বলা হয় Generalization।
+
+8
+00:01:39,000 --> 00:01:55,000
+একজন AI Engineer হিসেবে Training, Loss Function, Gradient Descent এবং Generalization সম্পর্কে পরিষ্কার ধারণা থাকা জরুরি। কারণ একটি Reliable AI Application তৈরি করতে Model কীভাবে শেখে, সেটি বোঝা অত্যন্ত গুরুত্বপূর্ণ।
+
+9
+00:01:55,000 --> 00:02:05,000
+আজকের মতো এতটুকুই। পরবর্তী Lesson-এ আমরা Machine Learning-এর আরও একটি গুরুত্বপূর্ণ Concept শিখব। AI Engineering শেখার এই Journey-তে আমাদের সঙ্গে থাকো।
+

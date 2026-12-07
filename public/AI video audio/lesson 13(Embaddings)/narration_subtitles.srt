@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:11,000
+ধরো, তুমি AI-কে বললে, I love programming। এখন প্রশ্ন হলো, Computer কীভাবে এই বাক্যের Meaning বুঝবে? এখানেই আসে Embeddings-এর ধারণা।
+
+2
+00:00:11,000 --> 00:00:25,000
+Embedding হলো এমন একটি পদ্ধতি, যার মাধ্যমে Text, Image কিংবা অন্য Data-কে Numerical Vector-এ রূপান্তর করা হয়। এই Vector-এর মাধ্যমে Machine Data-এর Semantic Relationship বা অর্থগত সম্পর্ক বুঝতে পারে।
+
+3
+00:00:25,000 --> 00:00:42,000
+ধরো, আমাদের কাছে King, Queen এবং Apple এই তিনটি শব্দ রয়েছে। একটি Embedding Model প্রতিটি শব্দকে আলাদা Numerical Vector-এ রূপান্তর করবে। যেমন Zero Point Eight Two, Zero Point Two One, Zero Point Six Five। এগুলো শুধু উদাহরণ।
+
+4
+00:00:42,000 --> 00:00:56,000
+এখন মজার বিষয় হলো, King এবং Queen-এর মধ্যে Semantic Relationship রয়েছে। তাই একটি উপযুক্ত Embedding Model সাধারণত তাদের Vector-কে কাছাকাছি অবস্থানে রাখবে। কিন্তু Apple-এর Vector তুলনামূলক দূরে থাকতে পারে।
+
+5
+00:00:56,000 --> 00:01:10,000
+একটি Vector-এর মধ্যে যতগুলো Numerical Value থাকে, সেটিকে বলা হয় Vector Dimension। যেমন চারটি Value থাকলে তার Dimension হবে Four। বিভিন্ন Embedding Model বিভিন্ন Dimension-এর Vector তৈরি করতে পারে।
+
+6
+00:01:10,000 --> 00:01:21,000
+দুটি Vector-এর মধ্যে কতটা Similarity রয়েছে, তা পরিমাপ করার জন্য Cosine Similarity ব্যবহার করা হয়। এর মাধ্যমে আমরা বুঝতে পারি দুটি Text-এর Meaning কতটা কাছাকাছি।
+
+7
+00:01:21,000 --> 00:01:35,000
+Embeddings ব্যবহার করা হয় Semantic Search, Recommendation System, Image Recognition এবং Document Retrieval-এর মতো গুরুত্বপূর্ণ কাজে। বিশেষ করে RAG Application তৈরিতে Embeddings অত্যন্ত গুরুত্বপূর্ণ।
+
+8
+00:01:35,000 --> 00:01:49,000
+RAG System-এ প্রথমে Documents-কে ছোট ছোট Chunk-এ ভাগ করা হয়। এরপর প্রতিটি Chunk-এর Embedding তৈরি করে Vector Database-এ Store করা হয়। User প্রশ্ন করলে তার Embedding তৈরি করে Relevant Information খুঁজে বের করা হয়।
+
+9
+00:01:49,000 --> 00:02:02,000
+একজন AI Engineer হিসেবে শুধু Embedding Generate করতে জানলেই হবে না। তোমাকে Vector Database, Indexing এবং Similarity Search-ও শিখতে হবে। কারণ এই Concept-গুলো দিয়েই তৈরি হয় Real-world AI Application।
+
+10
+00:02:02,000 --> 00:02:13,000
+আজকের মতো আমরা শিখলাম Embeddings কী এবং কীভাবে কাজ করে। পরবর্তী পর্বে আমরা শিখব Vector Database। AI Engineering শেখার এই Journey-তে যুক্ত থাকতে Follow করতে ভুলবে না।
+

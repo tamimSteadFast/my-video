@@ -1,4 +1,80 @@
 import { Composition, Folder } from "remotion";
+import { TrainingLesson14Video } from "./videos/training-lesson-14/TrainingLesson14Video";
+import {
+  TRN_FPS,
+  TRN_HEIGHT,
+  TRN_LESSON_14_DEFAULT_PROPS,
+  TRN_SCENES,
+  TRN_TOTAL_FRAMES,
+  TRN_WIDTH,
+  trainingLesson14Schema,
+} from "./videos/training-lesson-14/config";
+import { Scene01TrainingHook as TrnScene01 } from "./videos/training-lesson-14/scenes/Scene01TrainingHook";
+import { Scene02ModelNeuralFlow as TrnScene02 } from "./videos/training-lesson-14/scenes/Scene02ModelNeuralFlow";
+import { Scene03CatDogDataset as TrnScene03 } from "./videos/training-lesson-14/scenes/Scene03CatDogDataset";
+import { Scene04PredictionAndLoss as TrnScene04 } from "./videos/training-lesson-14/scenes/Scene04PredictionAndLoss";
+import { Scene05ParameterUpdate as TrnScene05 } from "./videos/training-lesson-14/scenes/Scene05ParameterUpdate";
+import { Scene06RepeatedTrainingEpoch as TrnScene06 } from "./videos/training-lesson-14/scenes/Scene06RepeatedTrainingEpoch";
+import { Scene07Generalization as TrnScene07 } from "./videos/training-lesson-14/scenes/Scene07Generalization";
+import { Scene08EngineerPillars as TrnScene08 } from "./videos/training-lesson-14/scenes/Scene08EngineerPillars";
+import { Scene09OutroJourney as TrnScene09 } from "./videos/training-lesson-14/scenes/Scene09OutroJourney";
+import { EmbeddingsLesson13Video } from "./videos/embeddings-lesson-13/EmbeddingsLesson13Video";
+import {
+  EMB_FPS,
+  EMB_HEIGHT,
+  EMB_LESSON_13_DEFAULT_PROPS,
+  EMB_SCENES,
+  EMB_TOTAL_FRAMES,
+  EMB_WIDTH,
+  embeddingsLesson13Schema,
+} from "./videos/embeddings-lesson-13/config";
+import { Scene01MeaningHook as EmbScene01 } from "./videos/embeddings-lesson-13/scenes/Scene01MeaningHook";
+import { Scene02EmbeddingConcept as EmbScene02 } from "./videos/embeddings-lesson-13/scenes/Scene02EmbeddingConcept";
+import { Scene03KingQueenApple as EmbScene03 } from "./videos/embeddings-lesson-13/scenes/Scene03KingQueenApple";
+import { Scene04SemanticSpace3D as EmbScene04 } from "./videos/embeddings-lesson-13/scenes/Scene04SemanticSpace3D";
+import { Scene05VectorDimensions as EmbScene05 } from "./videos/embeddings-lesson-13/scenes/Scene05VectorDimensions";
+import { Scene06CosineSimilarity as EmbScene06 } from "./videos/embeddings-lesson-13/scenes/Scene06CosineSimilarity";
+import { Scene07UseCasesAndRag as EmbScene07 } from "./videos/embeddings-lesson-13/scenes/Scene07UseCasesAndRag";
+import { Scene08RagPipeline as EmbScene08 } from "./videos/embeddings-lesson-13/scenes/Scene08RagPipeline";
+import { Scene09EngineerStack as EmbScene09 } from "./videos/embeddings-lesson-13/scenes/Scene09EngineerStack";
+import { Scene10VectorDbOutro as EmbScene10 } from "./videos/embeddings-lesson-13/scenes/Scene10VectorDbOutro";
+import { RepetitionPenaltiesLesson12Video } from "./videos/repetition-penalties-lesson-12/RepetitionPenaltiesLesson12Video";
+import {
+  REP_FPS,
+  REP_HEIGHT,
+  REP_LESSON_12_DEFAULT_PROPS,
+  REP_SCENES,
+  REP_TOTAL_FRAMES,
+  REP_WIDTH,
+  repetitionPenaltiesLesson12Schema,
+} from "./videos/repetition-penalties-lesson-12/config";
+import { Scene01RepeatHook as RepScene01 } from "./videos/repetition-penalties-lesson-12/scenes/Scene01RepeatHook";
+import { Scene02PenaltiesConcept as RepScene02 } from "./videos/repetition-penalties-lesson-12/scenes/Scene02PenaltiesConcept";
+import { Scene03FrequencyPenalty as RepScene03 } from "./videos/repetition-penalties-lesson-12/scenes/Scene03FrequencyPenalty";
+import { Scene04PresencePenalty as RepScene04 } from "./videos/repetition-penalties-lesson-12/scenes/Scene04PresencePenalty";
+import { Scene05FreqVsPresence as RepScene05 } from "./videos/repetition-penalties-lesson-12/scenes/Scene05FreqVsPresence";
+import { Scene06BlogWriterDemo as RepScene06 } from "./videos/repetition-penalties-lesson-12/scenes/Scene06BlogWriterDemo";
+import { Scene07OverPenaltyWarning as RepScene07 } from "./videos/repetition-penalties-lesson-12/scenes/Scene07OverPenaltyWarning";
+import { Scene08EngineerOutro as RepScene08 } from "./videos/repetition-penalties-lesson-12/scenes/Scene08EngineerOutro";
+import { TopPLesson11Video } from "./videos/top-p-lesson-11/TopPLesson11Video";
+import {
+  TOPP_FPS,
+  TOPP_HEIGHT,
+  TOPP_LESSON_11_DEFAULT_PROPS,
+  TOPP_SCENES,
+  TOPP_TOTAL_FRAMES,
+  TOPP_WIDTH,
+  topPLesson11Schema,
+} from "./videos/top-p-lesson-11/config";
+import { Scene01ChatGptHook as TopPScene01 } from "./videos/top-p-lesson-11/scenes/Scene01ChatGptHook";
+import { Scene02NucleusConcept as TopPScene02 } from "./videos/top-p-lesson-11/scenes/Scene02NucleusConcept";
+import { Scene03TokenProbabilities as TopPScene03 } from "./videos/top-p-lesson-11/scenes/Scene03TokenProbabilities";
+import { Scene04CumulativeThreshold as TopPScene04 } from "./videos/top-p-lesson-11/scenes/Scene04CumulativeThreshold";
+import { Scene05DynamicAndNormalize as TopPScene05 } from "./videos/top-p-lesson-11/scenes/Scene05DynamicAndNormalize";
+import { Scene06TopKVsTopP as TopPScene06 } from "./videos/top-p-lesson-11/scenes/Scene06TopKVsTopP";
+import { Scene07TopPSpectrum as TopPScene07 } from "./videos/top-p-lesson-11/scenes/Scene07TopPSpectrum";
+import { Scene08EngineerUseCases as TopPScene08 } from "./videos/top-p-lesson-11/scenes/Scene08EngineerUseCases";
+import { Scene09OutroQuestion as TopPScene09 } from "./videos/top-p-lesson-11/scenes/Scene09OutroQuestion";
 import { TopKLesson10Video } from "./videos/top-k-lesson-10/TopKLesson10Video";
 import {
   TOPK_FPS,
@@ -163,7 +239,11 @@ import { TOTAL_FRAMES as PAGEPILOT_FRAMES } from "./videos/pagepilot-promo/narra
 import { LlmExplainer } from "./videos/llm-explainer/LlmExplainer";
 import { LLM_TOTAL_FRAMES } from "./videos/llm-explainer/narration";
 import { SshStory, SSH_SCENE_COMPONENTS } from "./videos/ssh-story/SshStory";
-import { SSH_FPS, SSH_SCENES, SSH_TOTAL_FRAMES } from "./videos/ssh-story/narration";
+import {
+  SSH_FPS as SSH_STORY_FPS,
+  SSH_SCENES as SSH_STORY_SCENES,
+  SSH_TOTAL_FRAMES as SSH_STORY_TOTAL_FRAMES,
+} from "./videos/ssh-story/narration";
 import { HelloWorld } from "./videos/hello-world/HelloWorld";
 import { Logo } from "./videos/hello-world/Logo";
 import { Title } from "./videos/hello-world/Title";
@@ -171,6 +251,354 @@ import { Title } from "./videos/hello-world/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Training-Lesson-14">
+        <Composition
+          id="TrainingLesson14Reels"
+          component={TrainingLesson14Video}
+          schema={trainingLesson14Schema}
+          defaultProps={TRN_LESSON_14_DEFAULT_PROPS}
+          durationInFrames={TRN_TOTAL_FRAMES}
+          fps={TRN_FPS}
+          width={TRN_WIDTH}
+          height={TRN_HEIGHT}
+        />
+        <Folder name="Scenes">
+          <Composition
+            id="L14-01-TrainingHook"
+            component={TrnScene01}
+            durationInFrames={TRN_SCENES[0].sceneFrames}
+            fps={TRN_FPS}
+            width={TRN_WIDTH}
+            height={TRN_HEIGHT}
+          />
+          <Composition
+            id="L14-02-ModelNeuralFlow"
+            component={TrnScene02}
+            durationInFrames={TRN_SCENES[1].sceneFrames}
+            fps={TRN_FPS}
+            width={TRN_WIDTH}
+            height={TRN_HEIGHT}
+          />
+          <Composition
+            id="L14-03-CatDogDataset"
+            component={TrnScene03}
+            durationInFrames={TRN_SCENES[2].sceneFrames}
+            fps={TRN_FPS}
+            width={TRN_WIDTH}
+            height={TRN_HEIGHT}
+          />
+          <Composition
+            id="L14-04-PredictionAndLoss"
+            component={TrnScene04}
+            durationInFrames={TRN_SCENES[3].sceneFrames}
+            fps={TRN_FPS}
+            width={TRN_WIDTH}
+            height={TRN_HEIGHT}
+          />
+          <Composition
+            id="L14-05-ParameterUpdate"
+            component={TrnScene05}
+            durationInFrames={TRN_SCENES[4].sceneFrames}
+            fps={TRN_FPS}
+            width={TRN_WIDTH}
+            height={TRN_HEIGHT}
+          />
+          <Composition
+            id="L14-06-RepeatedTrainingEpoch"
+            component={TrnScene06}
+            durationInFrames={TRN_SCENES[5].sceneFrames}
+            fps={TRN_FPS}
+            width={TRN_WIDTH}
+            height={TRN_HEIGHT}
+          />
+          <Composition
+            id="L14-07-Generalization"
+            component={TrnScene07}
+            durationInFrames={TRN_SCENES[6].sceneFrames}
+            fps={TRN_FPS}
+            width={TRN_WIDTH}
+            height={TRN_HEIGHT}
+          />
+          <Composition
+            id="L14-08-EngineerPillars"
+            component={TrnScene08}
+            durationInFrames={TRN_SCENES[7].sceneFrames}
+            fps={TRN_FPS}
+            width={TRN_WIDTH}
+            height={TRN_HEIGHT}
+          />
+          <Composition
+            id="L14-09-OutroJourney"
+            component={TrnScene09}
+            durationInFrames={TRN_SCENES[8].sceneFrames}
+            fps={TRN_FPS}
+            width={TRN_WIDTH}
+            height={TRN_HEIGHT}
+          />
+        </Folder>
+      </Folder>
+
+      <Folder name="Embeddings-Lesson-13">
+        <Composition
+          id="EmbeddingsLesson13Reels"
+          component={EmbeddingsLesson13Video}
+          schema={embeddingsLesson13Schema}
+          defaultProps={EMB_LESSON_13_DEFAULT_PROPS}
+          durationInFrames={EMB_TOTAL_FRAMES}
+          fps={EMB_FPS}
+          width={EMB_WIDTH}
+          height={EMB_HEIGHT}
+        />
+        <Folder name="Scenes">
+          <Composition
+            id="L13-01-MeaningHook"
+            component={EmbScene01}
+            durationInFrames={EMB_SCENES[0].sceneFrames}
+            fps={EMB_FPS}
+            width={EMB_WIDTH}
+            height={EMB_HEIGHT}
+          />
+          <Composition
+            id="L13-02-EmbeddingConcept"
+            component={EmbScene02}
+            durationInFrames={EMB_SCENES[1].sceneFrames}
+            fps={EMB_FPS}
+            width={EMB_WIDTH}
+            height={EMB_HEIGHT}
+          />
+          <Composition
+            id="L13-03-KingQueenApple"
+            component={EmbScene03}
+            durationInFrames={EMB_SCENES[2].sceneFrames}
+            fps={EMB_FPS}
+            width={EMB_WIDTH}
+            height={EMB_HEIGHT}
+          />
+          <Composition
+            id="L13-04-SemanticSpace3D"
+            component={EmbScene04}
+            durationInFrames={EMB_SCENES[3].sceneFrames}
+            fps={EMB_FPS}
+            width={EMB_WIDTH}
+            height={EMB_HEIGHT}
+          />
+          <Composition
+            id="L13-05-VectorDimensions"
+            component={EmbScene05}
+            durationInFrames={EMB_SCENES[4].sceneFrames}
+            fps={EMB_FPS}
+            width={EMB_WIDTH}
+            height={EMB_HEIGHT}
+          />
+          <Composition
+            id="L13-06-CosineSimilarity"
+            component={EmbScene06}
+            durationInFrames={EMB_SCENES[5].sceneFrames}
+            fps={EMB_FPS}
+            width={EMB_WIDTH}
+            height={EMB_HEIGHT}
+          />
+          <Composition
+            id="L13-07-UseCasesAndRag"
+            component={EmbScene07}
+            durationInFrames={EMB_SCENES[6].sceneFrames}
+            fps={EMB_FPS}
+            width={EMB_WIDTH}
+            height={EMB_HEIGHT}
+          />
+          <Composition
+            id="L13-08-RagPipeline"
+            component={EmbScene08}
+            durationInFrames={EMB_SCENES[7].sceneFrames}
+            fps={EMB_FPS}
+            width={EMB_WIDTH}
+            height={EMB_HEIGHT}
+          />
+          <Composition
+            id="L13-09-EngineerStack"
+            component={EmbScene09}
+            durationInFrames={EMB_SCENES[8].sceneFrames}
+            fps={EMB_FPS}
+            width={EMB_WIDTH}
+            height={EMB_HEIGHT}
+          />
+          <Composition
+            id="L13-10-VectorDbOutro"
+            component={EmbScene10}
+            durationInFrames={EMB_SCENES[9].sceneFrames}
+            fps={EMB_FPS}
+            width={EMB_WIDTH}
+            height={EMB_HEIGHT}
+          />
+        </Folder>
+      </Folder>
+
+      <Folder name="Repetition-Penalties-Lesson-12">
+        <Composition
+          id="RepetitionPenaltiesLesson12Reels"
+          component={RepetitionPenaltiesLesson12Video}
+          schema={repetitionPenaltiesLesson12Schema}
+          defaultProps={REP_LESSON_12_DEFAULT_PROPS}
+          durationInFrames={REP_TOTAL_FRAMES}
+          fps={REP_FPS}
+          width={REP_WIDTH}
+          height={REP_HEIGHT}
+        />
+        <Folder name="Scenes">
+          <Composition
+            id="L12-01-RepeatHook"
+            component={RepScene01}
+            durationInFrames={REP_SCENES[0].sceneFrames}
+            fps={REP_FPS}
+            width={REP_WIDTH}
+            height={REP_HEIGHT}
+          />
+          <Composition
+            id="L12-02-PenaltiesConcept"
+            component={RepScene02}
+            durationInFrames={REP_SCENES[1].sceneFrames}
+            fps={REP_FPS}
+            width={REP_WIDTH}
+            height={REP_HEIGHT}
+          />
+          <Composition
+            id="L12-03-FrequencyPenalty"
+            component={RepScene03}
+            durationInFrames={REP_SCENES[2].sceneFrames}
+            fps={REP_FPS}
+            width={REP_WIDTH}
+            height={REP_HEIGHT}
+          />
+          <Composition
+            id="L12-04-PresencePenalty"
+            component={RepScene04}
+            durationInFrames={REP_SCENES[3].sceneFrames}
+            fps={REP_FPS}
+            width={REP_WIDTH}
+            height={REP_HEIGHT}
+          />
+          <Composition
+            id="L12-05-FreqVsPresence"
+            component={RepScene05}
+            durationInFrames={REP_SCENES[4].sceneFrames}
+            fps={REP_FPS}
+            width={REP_WIDTH}
+            height={REP_HEIGHT}
+          />
+          <Composition
+            id="L12-06-BlogWriterDemo"
+            component={RepScene06}
+            durationInFrames={REP_SCENES[5].sceneFrames}
+            fps={REP_FPS}
+            width={REP_WIDTH}
+            height={REP_HEIGHT}
+          />
+          <Composition
+            id="L12-07-OverPenaltyWarning"
+            component={RepScene07}
+            durationInFrames={REP_SCENES[6].sceneFrames}
+            fps={REP_FPS}
+            width={REP_WIDTH}
+            height={REP_HEIGHT}
+          />
+          <Composition
+            id="L12-08-EngineerOutro"
+            component={RepScene08}
+            durationInFrames={REP_SCENES[7].sceneFrames}
+            fps={REP_FPS}
+            width={REP_WIDTH}
+            height={REP_HEIGHT}
+          />
+        </Folder>
+      </Folder>
+
+      <Folder name="Top-P-Lesson-11">
+        <Composition
+          id="TopPLesson11Reels"
+          component={TopPLesson11Video}
+          schema={topPLesson11Schema}
+          defaultProps={TOPP_LESSON_11_DEFAULT_PROPS}
+          durationInFrames={TOPP_TOTAL_FRAMES}
+          fps={TOPP_FPS}
+          width={TOPP_WIDTH}
+          height={TOPP_HEIGHT}
+        />
+        <Folder name="Scenes">
+          <Composition
+            id="L11-01-ChatGptHook"
+            component={TopPScene01}
+            durationInFrames={TOPP_SCENES[0].sceneFrames}
+            fps={TOPP_FPS}
+            width={TOPP_WIDTH}
+            height={TOPP_HEIGHT}
+          />
+          <Composition
+            id="L11-02-NucleusConcept"
+            component={TopPScene02}
+            durationInFrames={TOPP_SCENES[1].sceneFrames}
+            fps={TOPP_FPS}
+            width={TOPP_WIDTH}
+            height={TOPP_HEIGHT}
+          />
+          <Composition
+            id="L11-03-TokenProbabilities"
+            component={TopPScene03}
+            durationInFrames={TOPP_SCENES[2].sceneFrames}
+            fps={TOPP_FPS}
+            width={TOPP_WIDTH}
+            height={TOPP_HEIGHT}
+          />
+          <Composition
+            id="L11-04-CumulativeThreshold"
+            component={TopPScene04}
+            durationInFrames={TOPP_SCENES[3].sceneFrames}
+            fps={TOPP_FPS}
+            width={TOPP_WIDTH}
+            height={TOPP_HEIGHT}
+          />
+          <Composition
+            id="L11-05-DynamicAndNormalize"
+            component={TopPScene05}
+            durationInFrames={TOPP_SCENES[4].sceneFrames}
+            fps={TOPP_FPS}
+            width={TOPP_WIDTH}
+            height={TOPP_HEIGHT}
+          />
+          <Composition
+            id="L11-06-TopKVsTopP"
+            component={TopPScene06}
+            durationInFrames={TOPP_SCENES[5].sceneFrames}
+            fps={TOPP_FPS}
+            width={TOPP_WIDTH}
+            height={TOPP_HEIGHT}
+          />
+          <Composition
+            id="L11-07-TopPSpectrum"
+            component={TopPScene07}
+            durationInFrames={TOPP_SCENES[6].sceneFrames}
+            fps={TOPP_FPS}
+            width={TOPP_WIDTH}
+            height={TOPP_HEIGHT}
+          />
+          <Composition
+            id="L11-08-EngineerUseCases"
+            component={TopPScene08}
+            durationInFrames={TOPP_SCENES[7].sceneFrames}
+            fps={TOPP_FPS}
+            width={TOPP_WIDTH}
+            height={TOPP_HEIGHT}
+          />
+          <Composition
+            id="L11-09-OutroQuestion"
+            component={TopPScene09}
+            durationInFrames={TOPP_SCENES[8].sceneFrames}
+            fps={TOPP_FPS}
+            width={TOPP_WIDTH}
+            height={TOPP_HEIGHT}
+          />
+        </Folder>
+      </Folder>
+
       <Folder name="Top-K-Lesson-10">
         <Composition
           id="TopKLesson10Reels"
@@ -1020,18 +1448,18 @@ export const RemotionRoot: React.FC = () => {
         <Composition
           id="SshStory"
           component={SshStory}
-          durationInFrames={SSH_TOTAL_FRAMES}
-          fps={SSH_FPS}
+          durationInFrames={SSH_STORY_TOTAL_FRAMES}
+          fps={SSH_STORY_FPS}
           width={1080}
           height={1920}
         />
-        {SSH_SCENES.map((sc, i) => (
+        {SSH_STORY_SCENES.map((sc, i) => (
           <Composition
             key={sc.id}
-            id={`SshScene${String(sc.id).padStart(2, "0")}`}
+            id={`SshStoryScene${String(sc.id).padStart(2, "0")}`}
             component={SSH_SCENE_COMPONENTS[i] as React.FC}
             durationInFrames={sc.frames}
-            fps={SSH_FPS}
+            fps={SSH_STORY_FPS}
             width={1080}
             height={1920}
           />
