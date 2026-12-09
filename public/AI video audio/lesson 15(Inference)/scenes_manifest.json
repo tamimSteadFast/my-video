@@ -1,0 +1,87 @@
+{
+  "title": "What is Inference in Artificial Intelligence?",
+  "generatedWith": "Google Gemini 3.8 Flash TTS",
+  "totalScenes": 8,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Scene 1",
+      "fileName": "scene_01_curious_scene_1.wav",
+      "emotion": "Curious",
+      "targetDuration": 10,
+      "actualDuration": 12,
+      "narration": "ধরো, তুমি একটি Self-driving Car-এ বসে আছো। গাড়িটি একটি নতুন রাস্তায় চলার সময় সামনে একটি Stop Sign দেখতে পেল। কিন্তু প্রশ্ন হলো, গাড়িটি কীভাবে বুঝতে পারল এটি একটি Stop Sign?",
+      "generated": true
+    },
+    {
+      "scene": 2,
+      "title": "Scene 2",
+      "fileName": "scene_02_explanatory_scene_2.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 12,
+      "actualDuration": 15,
+      "narration": "এর পেছনে কাজ করছে Artificial Intelligence-এর একটি গুরুত্বপূর্ণ Process, যার নাম Inference। সহজ ভাষায়, একটি Trained Machine Learning Model যখন নতুন Data থেকে Prediction তৈরি করে, তখন সেই Process-কে Inference বলা হয়।",
+      "generated": true
+    },
+    {
+      "scene": 3,
+      "title": "Scene 3",
+      "fileName": "scene_03_educational_scene_3.wav",
+      "emotion": "Educational",
+      "targetDuration": 12,
+      "actualDuration": 10,
+      "narration": "প্রথমে AI Model-কে হাজার হাজার Traffic Sign-এর ছবি দিয়ে Train করা হয়। Training-এর মাধ্যমে Model বিভিন্ন Traffic Sign-এর Pattern এবং বৈশিষ্ট্য শিখে নেয়।",
+      "generated": true
+    },
+    {
+      "scene": 4,
+      "title": "Scene 4",
+      "fileName": "scene_04_analytical_scene_4.wav",
+      "emotion": "Analytical",
+      "targetDuration": 12,
+      "actualDuration": 12,
+      "narration": "এরপর গাড়িটি যখন একটি নতুন Stop Sign দেখতে পায়, তখন Model তার আগে শেখা Knowledge ব্যবহার করে Sign-টি Identify করে। এই নতুন Data থেকে Prediction তৈরি করার কাজটিই হলো Inference।",
+      "generated": true
+    },
+    {
+      "scene": 5,
+      "title": "Scene 5",
+      "fileName": "scene_05_comparative_scene_5.wav",
+      "emotion": "Comparative",
+      "targetDuration": 12,
+      "actualDuration": 10,
+      "narration": "এখানে একটি বিষয় মনে রাখতে হবে। Training-এর কাজ হলো Model-কে শেখানো। আর Inference-এর কাজ হলো সেই শেখা Knowledge ব্যবহার করে নতুন Input-এর Prediction তৈরি করা।",
+      "generated": true
+    },
+    {
+      "scene": 6,
+      "title": "Scene 6",
+      "fileName": "scene_06_practical_scene_6.wav",
+      "emotion": "Practical",
+      "targetDuration": 12,
+      "actualDuration": 14,
+      "narration": "বাস্তব Software Engineering-এ আমরা Trained Model-কে Backend API-এর সঙ্গে Integrate করি। User যখন Image Upload করে, Backend সেটি Model-এ পাঠায় এবং Model Prediction তৈরি করে JSON Response হিসেবে Result ফেরত দেয়।",
+      "generated": true
+    },
+    {
+      "scene": 7,
+      "title": "Scene 7",
+      "fileName": "scene_07_professional_scene_7.wav",
+      "emotion": "Professional",
+      "targetDuration": 12,
+      "actualDuration": 18,
+      "narration": "একজন AI Engineer হিসেবে আমাদের Inference Latency, Throughput, Computational Cost এবং Model Deployment-এর মতো বিষয়গুলোও বুঝতে হবে। কারণ Production Environment-এ একটি AI Application কতটা Fast এবং Reliable হবে, তা অনেকটাই Inference-এর ওপর নির্ভর করে।",
+      "generated": true
+    },
+    {
+      "scene": 8,
+      "title": "Scene 8",
+      "fileName": "scene_08_inspirational_scene_8.wav",
+      "emotion": "Inspirational",
+      "targetDuration": 10,
+      "actualDuration": 13,
+      "narration": "মনে রাখবে, Training একটি AI Model-কে শেখায়, আর Inference সেই Model-কে বাস্তবে কাজ করতে সাহায্য করে। পরবর্তী Lesson-এ আমরা AI Engineering-এর আরও গুরুত্বপূর্ণ Concept শিখব।",
+      "generated": true
+    }
+  ]
+}

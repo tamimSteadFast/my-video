@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:16,000
+ধরো, তুমি একটি AI Chatbot তৈরি করেছ। User যখন প্রশ্ন করে, তখন Chatbot কীভাবে হাজার হাজার Document থেকে সবচেয়ে Relevant Information খুঁজে বের করে? এর পেছনে গুরুত্বপূর্ণ একটি Technology হলো Vector Database।
+
+2
+00:00:16,000 --> 00:00:31,000
+Vector Database হলো একটি Specialized Database System, যেখানে Data-কে Numerical Vector বা Embedding হিসেবে Store, Index এবং Retrieve করা হয়। এটি শুধু Keyword নয়, বরং Data-এর Semantic Similarity বুঝে Search করতে সাহায্য করে।
+
+3
+00:00:31,000 --> 00:00:43,000
+কিন্তু Vector আসলে কী? Vector হলো একাধিক Numerical Value-এর একটি Collection। Embedding Model আমাদের Text, Image অথবা Audio-কে এই Numerical Representation-এ Convert করতে পারে।
+
+4
+00:00:43,000 --> 00:00:59,000
+ধরো, একটি বাক্য হলো I Love Programming। Embedding Model এই বাক্যটিকে একটি Vector-এ Convert করবে। আবার I Enjoy Coding বাক্যটিও একটি Vector তৈরি করবে। দুটি Vector-এর মধ্যে Similarity Calculate করে তাদের অর্থের মিল বোঝা যায়।
+
+5
+00:00:59,000 --> 00:01:13,000
+Vector Database Similarity Search ব্যবহার করে Query-এর কাছাকাছি Vector খুঁজে বের করে। এখানে Cosine Similarity, Euclidean Distance এবং Dot Product-এর মতো Mathematical Technique ব্যবহার করা হয়।
+
+6
+00:01:13,000 --> 00:01:27,000
+বড় Dataset-এ দ্রুত Search করার জন্য Vector Database ANN বা Approximate Nearest Neighbor ব্যবহার করতে পারে। HNSW এবং IVF হলো জনপ্রিয় Indexing Technique, যা Search Performance উন্নত করতে সাহায্য করে।
+
+7
+00:01:27,000 --> 00:01:40,000
+বর্তমানে Pinecone, Chroma, Qdrant এবং Weaviate-এর মতো Technology Vector Search-এর জন্য ব্যবহার করা হচ্ছে। এগুলো দিয়ে Semantic Search, Recommendation System এবং AI-powered Application তৈরি করা যায়।
+
+8
+00:01:40,000 --> 00:01:54,000
+বিশেষ করে RAG Application-এ Vector Database অত্যন্ত গুরুত্বপূর্ণ। প্রথমে Document থেকে Embedding তৈরি হয়, তারপর Vector Database-এ Store হয়। User প্রশ্ন করলে Relevant Information Retrieve করে LLM-কে দেওয়া হয়।
+
+9
+00:01:54,000 --> 00:02:07,000
+একজন AI Engineer হিসেবে তোমার Vector, Embedding, Similarity Search এবং Indexing সম্পর্কে পরিষ্কার ধারণা থাকা প্রয়োজন। আমাদের পরবর্তী লক্ষ্য হলো একটি Real-world Semantic Search Engine তৈরি করা।
+
+10
+00:02:07,000 --> 00:02:17,000
+এভাবেই আমরা Step by Step AI Engineering শিখব এবং বাস্তব Project তৈরি করব। তুমি কি AI Engineer হতে চাও? তাহলে Learning Journey-তে যুক্ত থাকো!
+

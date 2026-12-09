@@ -66,7 +66,9 @@
     "render:lesson11:reels": "remotion render TopPLesson11Reels out/lesson-11/top-p-lesson-11-reels-1080x1920.mp4 --codec=h264",
     "render:lesson12:reels": "remotion render RepetitionPenaltiesLesson12Reels out/lesson-12/repetition-penalties-lesson-12-reels-1080x1920.mp4 --codec=h264",
     "render:lesson13:reels": "remotion render EmbeddingsLesson13Reels out/lesson-13/embeddings-lesson-13-reels-1080x1920.mp4 --codec=h264",
-    "render:lesson14:reels": "remotion render TrainingLesson14Reels out/lesson-14/training-lesson-14-reels-1080x1920.mp4 --codec=h264"
+    "render:lesson14:reels": "remotion render TrainingLesson14Reels out/lesson-14/training-lesson-14-reels-1080x1920.mp4 --codec=h264",
+    "render:lesson15:reels": "remotion render InferenceLesson15Reels out/lesson-15/inference-lesson-15-reels-1080x1920.mp4 --codec=h264",
+    "render:lesson16:reels": "remotion render VectorDbLesson16Reels out/lesson-16/vector-db-lesson-16-reels-1080x1920.mp4 --codec=h264"
   },
   "allowScripts": {
     "esbuild": false

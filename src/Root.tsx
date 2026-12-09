@@ -1,4 +1,40 @@
 import { Composition, Folder } from "remotion";
+import { VectorDbLesson16Video } from "./videos/vector-db-lesson-16/VectorDbLesson16Video";
+import {
+  VDB_FPS,
+  VDB_HEIGHT,
+  VDB_SCENES,
+  VDB_TOTAL_FRAMES,
+  VDB_WIDTH,
+  vectorDbLesson16Schema,
+} from "./videos/vector-db-lesson-16/config";
+import { Scene01ChatbotHook as VdbScene01 } from "./videos/vector-db-lesson-16/scenes/Scene01ChatbotHook";
+import { Scene02VectorDbDefinition as VdbScene02 } from "./videos/vector-db-lesson-16/scenes/Scene02VectorDbDefinition";
+import { Scene03WhatIsVector as VdbScene03 } from "./videos/vector-db-lesson-16/scenes/Scene03WhatIsVector";
+import { Scene04SemanticSimilarityDemo as VdbScene04 } from "./videos/vector-db-lesson-16/scenes/Scene04SemanticSimilarityDemo";
+import { Scene05SimilarityMath as VdbScene05 } from "./videos/vector-db-lesson-16/scenes/Scene05SimilarityMath";
+import { Scene06AnnIndexing as VdbScene06 } from "./videos/vector-db-lesson-16/scenes/Scene06AnnIndexing";
+import { Scene07VectorDbEcosystem as VdbScene07 } from "./videos/vector-db-lesson-16/scenes/Scene07VectorDbEcosystem";
+import { Scene08RagPipeline as VdbScene08 } from "./videos/vector-db-lesson-16/scenes/Scene08RagPipeline";
+import { Scene09EngineerRoadmap as VdbScene09 } from "./videos/vector-db-lesson-16/scenes/Scene09EngineerRoadmap";
+import { Scene10JourneyOutro as VdbScene10 } from "./videos/vector-db-lesson-16/scenes/Scene10JourneyOutro";
+import { InferenceLesson15Video } from "./videos/inference-lesson-15/InferenceLesson15Video";
+import {
+  INF_FPS,
+  INF_HEIGHT,
+  INF_SCENES,
+  INF_TOTAL_FRAMES,
+  INF_WIDTH,
+  inferenceLesson15Schema,
+} from "./videos/inference-lesson-15/config";
+import { Scene01AutonomousHook as InfScene01 } from "./videos/inference-lesson-15/scenes/Scene01AutonomousHook";
+import { Scene02InferenceDefinition as InfScene02 } from "./videos/inference-lesson-15/scenes/Scene02InferenceDefinition";
+import { Scene03TrafficSignTraining as InfScene03 } from "./videos/inference-lesson-15/scenes/Scene03TrafficSignTraining";
+import { Scene04LivePrediction as InfScene04 } from "./videos/inference-lesson-15/scenes/Scene04LivePrediction";
+import { Scene05TrainingVsInference as InfScene05 } from "./videos/inference-lesson-15/scenes/Scene05TrainingVsInference";
+import { Scene06BackendApiFlow as InfScene06 } from "./videos/inference-lesson-15/scenes/Scene06BackendApiFlow";
+import { Scene07ProductionMetrics as InfScene07 } from "./videos/inference-lesson-15/scenes/Scene07ProductionMetrics";
+import { Scene08InferenceOutro as InfScene08 } from "./videos/inference-lesson-15/scenes/Scene08InferenceOutro";
 import { TrainingLesson14Video } from "./videos/training-lesson-14/TrainingLesson14Video";
 import {
   TRN_FPS,
@@ -251,6 +287,189 @@ import { Title } from "./videos/hello-world/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="VectorDB-Lesson-16">
+        <Composition
+          id="VectorDbLesson16Reels"
+          component={VectorDbLesson16Video}
+          schema={vectorDbLesson16Schema}
+          defaultProps={{
+            hasVoiceover: true,
+            hasSfx: true,
+            showSafeZoneGuides: false,
+            showSubtitles: true,
+          }}
+          durationInFrames={VDB_TOTAL_FRAMES}
+          fps={VDB_FPS}
+          width={VDB_WIDTH}
+          height={VDB_HEIGHT}
+        />
+        <Folder name="Scenes">
+          <Composition
+            id="L16-01-ChatbotHook"
+            component={VdbScene01}
+            durationInFrames={VDB_SCENES[0].sceneFrames}
+            fps={VDB_FPS}
+            width={VDB_WIDTH}
+            height={VDB_HEIGHT}
+          />
+          <Composition
+            id="L16-02-VectorDbDefinition"
+            component={VdbScene02}
+            durationInFrames={VDB_SCENES[1].sceneFrames}
+            fps={VDB_FPS}
+            width={VDB_WIDTH}
+            height={VDB_HEIGHT}
+          />
+          <Composition
+            id="L16-03-WhatIsVector"
+            component={VdbScene03}
+            durationInFrames={VDB_SCENES[2].sceneFrames}
+            fps={VDB_FPS}
+            width={VDB_WIDTH}
+            height={VDB_HEIGHT}
+          />
+          <Composition
+            id="L16-04-SemanticSimilarityDemo"
+            component={VdbScene04}
+            durationInFrames={VDB_SCENES[3].sceneFrames}
+            fps={VDB_FPS}
+            width={VDB_WIDTH}
+            height={VDB_HEIGHT}
+          />
+          <Composition
+            id="L16-05-SimilarityMath"
+            component={VdbScene05}
+            durationInFrames={VDB_SCENES[4].sceneFrames}
+            fps={VDB_FPS}
+            width={VDB_WIDTH}
+            height={VDB_HEIGHT}
+          />
+          <Composition
+            id="L16-06-AnnIndexing"
+            component={VdbScene06}
+            durationInFrames={VDB_SCENES[5].sceneFrames}
+            fps={VDB_FPS}
+            width={VDB_WIDTH}
+            height={VDB_HEIGHT}
+          />
+          <Composition
+            id="L16-07-VectorDbEcosystem"
+            component={VdbScene07}
+            durationInFrames={VDB_SCENES[6].sceneFrames}
+            fps={VDB_FPS}
+            width={VDB_WIDTH}
+            height={VDB_HEIGHT}
+          />
+          <Composition
+            id="L16-08-RagPipeline"
+            component={VdbScene08}
+            durationInFrames={VDB_SCENES[7].sceneFrames}
+            fps={VDB_FPS}
+            width={VDB_WIDTH}
+            height={VDB_HEIGHT}
+          />
+          <Composition
+            id="L16-09-EngineerRoadmap"
+            component={VdbScene09}
+            durationInFrames={VDB_SCENES[8].sceneFrames}
+            fps={VDB_FPS}
+            width={VDB_WIDTH}
+            height={VDB_HEIGHT}
+          />
+          <Composition
+            id="L16-10-JourneyOutro"
+            component={VdbScene10}
+            durationInFrames={VDB_SCENES[9].sceneFrames}
+            fps={VDB_FPS}
+            width={VDB_WIDTH}
+            height={VDB_HEIGHT}
+          />
+        </Folder>
+      </Folder>
+      <Folder name="Inference-Lesson-15">
+        <Composition
+          id="InferenceLesson15Reels"
+          component={InferenceLesson15Video}
+          schema={inferenceLesson15Schema}
+          defaultProps={{
+            hasVoiceover: true,
+            hasSfx: true,
+            showSafeZoneGuides: false,
+            showSubtitles: true,
+          }}
+          durationInFrames={INF_TOTAL_FRAMES}
+          fps={INF_FPS}
+          width={INF_WIDTH}
+          height={INF_HEIGHT}
+        />
+        <Folder name="Scenes">
+          <Composition
+            id="L15-01-AutonomousHook"
+            component={InfScene01}
+            durationInFrames={INF_SCENES[0].sceneFrames}
+            fps={INF_FPS}
+            width={INF_WIDTH}
+            height={INF_HEIGHT}
+          />
+          <Composition
+            id="L15-02-InferenceDefinition"
+            component={InfScene02}
+            durationInFrames={INF_SCENES[1].sceneFrames}
+            fps={INF_FPS}
+            width={INF_WIDTH}
+            height={INF_HEIGHT}
+          />
+          <Composition
+            id="L15-03-TrafficSignTraining"
+            component={InfScene03}
+            durationInFrames={INF_SCENES[2].sceneFrames}
+            fps={INF_FPS}
+            width={INF_WIDTH}
+            height={INF_HEIGHT}
+          />
+          <Composition
+            id="L15-04-LivePrediction"
+            component={InfScene04}
+            durationInFrames={INF_SCENES[3].sceneFrames}
+            fps={INF_FPS}
+            width={INF_WIDTH}
+            height={INF_HEIGHT}
+          />
+          <Composition
+            id="L15-05-TrainingVsInference"
+            component={InfScene05}
+            durationInFrames={INF_SCENES[4].sceneFrames}
+            fps={INF_FPS}
+            width={INF_WIDTH}
+            height={INF_HEIGHT}
+          />
+          <Composition
+            id="L15-06-BackendApiFlow"
+            component={InfScene06}
+            durationInFrames={INF_SCENES[5].sceneFrames}
+            fps={INF_FPS}
+            width={INF_WIDTH}
+            height={INF_HEIGHT}
+          />
+          <Composition
+            id="L15-07-ProductionMetrics"
+            component={InfScene07}
+            durationInFrames={INF_SCENES[6].sceneFrames}
+            fps={INF_FPS}
+            width={INF_WIDTH}
+            height={INF_HEIGHT}
+          />
+          <Composition
+            id="L15-08-InferenceOutro"
+            component={InfScene08}
+            durationInFrames={INF_SCENES[7].sceneFrames}
+            fps={INF_FPS}
+            width={INF_WIDTH}
+            height={INF_HEIGHT}
+          />
+        </Folder>
+      </Folder>
+
       <Folder name="Training-Lesson-14">
         <Composition
           id="TrainingLesson14Reels"
