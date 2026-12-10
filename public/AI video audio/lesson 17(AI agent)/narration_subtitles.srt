@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:16,000
+ধরো, তুমি একটি AI Assistant-কে বললে, আমার জন্য একটি Research Report তৈরি করো। এখন AI শুধু তোমাকে Research করার পদ্ধতি বলে দেবে, নাকি নিজেই বিভিন্ন Website থেকে তথ্য সংগ্রহ করে Report তৈরি করবে? এই কাজটি করতে পারে AI Agent!
+
+2
+00:00:16,000 --> 00:00:31,000
+AI Agent হলো এমন একটি Autonomous Software System, যেটি নিজের Environment থেকে Information সংগ্রহ করতে পারে, সেই Information বিশ্লেষণ করে Decision নিতে পারে এবং নির্দিষ্ট Goal অর্জনের জন্য বিভিন্ন Action সম্পাদন করতে পারে।
+
+3
+00:00:31,000 --> 00:00:49,000
+একটি AI Agent সাধারণত কয়েকটি ধাপে কাজ করে। প্রথমে Perception-এর মাধ্যমে Information সংগ্রহ করে। এরপর Reasoning করে Decision নেয়। তারপর Action-এর মাধ্যমে Tools বা External API ব্যবহার করে এবং সবশেষে Feedback থেকে Result পর্যবেক্ষণ করে।
+
+4
+00:00:49,000 --> 00:01:07,000
+একটি AI Agent-এর গুরুত্বপূর্ণ Components হলো LLM, Tools, Memory এবং Planning। LLM Reasoning করতে সাহায্য করে। Tools দিয়ে External Systems ব্যবহার করা যায়। Memory প্রয়োজনীয় Information ধরে রাখে এবং Planning বড় Task-কে ছোট ছোট Task-এ ভাগ করে।
+
+5
+00:01:07,000 --> 00:01:22,000
+এখন Chatbot এবং AI Agent-এর পার্থক্য বুঝি। একটি সাধারণ Chatbot মূলত তোমার প্রশ্নের উত্তর দেয়। কিন্তু AI Agent API Call করতে পারে, Database থেকে Information সংগ্রহ করতে পারে এবং প্রয়োজন অনুযায়ী একাধিক Action সম্পন্ন করতে পারে।
+
+6
+00:01:22,000 --> 00:01:42,000
+বাস্তব Software Development-এ AI Agent ব্যবহার হচ্ছে Customer Support Automation, AI Coding Assistant, Research Automation এবং Personal Assistant তৈরিতে। একজন Web Developer হিসেবে তুমি React, FastAPI, LLM এবং LangGraph ব্যবহার করে নিজের AI Agent তৈরি করতে পারো।
+
+7
+00:01:42,000 --> 00:02:02,000
+তবে মনে রাখবে, AI Agent তৈরি করা মানে শুধু একটি LLM-এর সঙ্গে API Connect করা নয়। এখানে Tool Calling, Memory Management, Planning, Error Handling এবং Security নিশ্চিত করাও একজন AI Engineer-এর দায়িত্ব। আমাদের পরবর্তী লক্ষ্য হবে একটি Real-world AI Agent তৈরি করা।
+

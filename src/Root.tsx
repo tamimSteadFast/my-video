@@ -1,4 +1,20 @@
 import { Composition, Folder } from "remotion";
+import { AiAgentLesson17Video } from "./videos/ai-agent-lesson-17/AiAgentLesson17Video";
+import {
+  AGT_FPS,
+  AGT_HEIGHT,
+  AGT_SCENES,
+  AGT_TOTAL_FRAMES,
+  AGT_WIDTH,
+  aiAgentLesson17Schema,
+} from "./videos/ai-agent-lesson-17/config";
+import { Scene01ResearchHook as AgtScene01 } from "./videos/ai-agent-lesson-17/scenes/Scene01ResearchHook";
+import { Scene02AutonomousDef as AgtScene02 } from "./videos/ai-agent-lesson-17/scenes/Scene02AutonomousDef";
+import { Scene03AgentLoop as AgtScene03 } from "./videos/ai-agent-lesson-17/scenes/Scene03AgentLoop";
+import { Scene04CoreComponents as AgtScene04 } from "./videos/ai-agent-lesson-17/scenes/Scene04CoreComponents";
+import { Scene05ChatbotVsAgent as AgtScene05 } from "./videos/ai-agent-lesson-17/scenes/Scene05ChatbotVsAgent";
+import { Scene06UseCasesStack as AgtScene06 } from "./videos/ai-agent-lesson-17/scenes/Scene06UseCasesStack";
+import { Scene07ProductionOutro as AgtScene07 } from "./videos/ai-agent-lesson-17/scenes/Scene07ProductionOutro";
 import { VectorDbLesson16Video } from "./videos/vector-db-lesson-16/VectorDbLesson16Video";
 import {
   VDB_FPS,
@@ -287,6 +303,82 @@ import { Title } from "./videos/hello-world/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="AI-Agent-Lesson-17">
+        <Composition
+          id="AiAgentLesson17Reels"
+          component={AiAgentLesson17Video}
+          schema={aiAgentLesson17Schema}
+          defaultProps={{
+            hasVoiceover: true,
+            hasSfx: true,
+            showSafeZoneGuides: false,
+            showSubtitles: true,
+          }}
+          durationInFrames={AGT_TOTAL_FRAMES}
+          fps={AGT_FPS}
+          width={AGT_WIDTH}
+          height={AGT_HEIGHT}
+        />
+        <Folder name="Scenes">
+          <Composition
+            id="L17-01-ResearchHook"
+            component={AgtScene01}
+            durationInFrames={AGT_SCENES[0].sceneFrames}
+            fps={AGT_FPS}
+            width={AGT_WIDTH}
+            height={AGT_HEIGHT}
+          />
+          <Composition
+            id="L17-02-AutonomousDef"
+            component={AgtScene02}
+            durationInFrames={AGT_SCENES[1].sceneFrames}
+            fps={AGT_FPS}
+            width={AGT_WIDTH}
+            height={AGT_HEIGHT}
+          />
+          <Composition
+            id="L17-03-AgentLoop"
+            component={AgtScene03}
+            durationInFrames={AGT_SCENES[2].sceneFrames}
+            fps={AGT_FPS}
+            width={AGT_WIDTH}
+            height={AGT_HEIGHT}
+          />
+          <Composition
+            id="L17-04-CoreComponents"
+            component={AgtScene04}
+            durationInFrames={AGT_SCENES[3].sceneFrames}
+            fps={AGT_FPS}
+            width={AGT_WIDTH}
+            height={AGT_HEIGHT}
+          />
+          <Composition
+            id="L17-05-ChatbotVsAgent"
+            component={AgtScene05}
+            durationInFrames={AGT_SCENES[4].sceneFrames}
+            fps={AGT_FPS}
+            width={AGT_WIDTH}
+            height={AGT_HEIGHT}
+          />
+          <Composition
+            id="L17-06-UseCasesStack"
+            component={AgtScene06}
+            durationInFrames={AGT_SCENES[5].sceneFrames}
+            fps={AGT_FPS}
+            width={AGT_WIDTH}
+            height={AGT_HEIGHT}
+          />
+          <Composition
+            id="L17-07-ProductionOutro"
+            component={AgtScene07}
+            durationInFrames={AGT_SCENES[6].sceneFrames}
+            fps={AGT_FPS}
+            width={AGT_WIDTH}
+            height={AGT_HEIGHT}
+          />
+        </Folder>
+      </Folder>
+
       <Folder name="VectorDB-Lesson-16">
         <Composition
           id="VectorDbLesson16Reels"

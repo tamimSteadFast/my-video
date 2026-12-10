@@ -68,7 +68,8 @@
     "render:lesson13:reels": "remotion render EmbeddingsLesson13Reels out/lesson-13/embeddings-lesson-13-reels-1080x1920.mp4 --codec=h264",
     "render:lesson14:reels": "remotion render TrainingLesson14Reels out/lesson-14/training-lesson-14-reels-1080x1920.mp4 --codec=h264",
     "render:lesson15:reels": "remotion render InferenceLesson15Reels out/lesson-15/inference-lesson-15-reels-1080x1920.mp4 --codec=h264",
-    "render:lesson16:reels": "remotion render VectorDbLesson16Reels out/lesson-16/vector-db-lesson-16-reels-1080x1920.mp4 --codec=h264"
+    "render:lesson16:reels": "remotion render VectorDbLesson16Reels out/lesson-16/vector-db-lesson-16-reels-1080x1920.mp4 --codec=h264",
+    "render:lesson17:reels": "remotion render AiAgentLesson17Reels out/lesson-17/ai-agent-lesson-17-reels-1080x1920.mp4 --codec=h264"
   },
   "allowScripts": {
     "esbuild": false
