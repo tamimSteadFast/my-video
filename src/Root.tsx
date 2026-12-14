@@ -1,4 +1,6 @@
 import { Composition, Folder } from "remotion";
+import { RagLesson18Video } from "./videos/rag-lesson-18/RagLesson18Video";
+import { RAG_FPS, RAG_HEIGHT, RAG_TOTAL_FRAMES, RAG_WIDTH, ragLesson18Schema } from "./videos/rag-lesson-18/config";
 import { AiAgentLesson17Video } from "./videos/ai-agent-lesson-17/AiAgentLesson17Video";
 import {
   AGT_FPS,
@@ -303,6 +305,18 @@ import { Title } from "./videos/hello-world/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="RAG-Lesson-18">
+        <Composition
+          id="RagLesson18Reels"
+          component={RagLesson18Video}
+          schema={ragLesson18Schema}
+          defaultProps={{ hasVoiceover: true, hasSfx: true, showSubtitles: true, showSafeZoneGuides: false }}
+          durationInFrames={RAG_TOTAL_FRAMES}
+          fps={RAG_FPS}
+          width={RAG_WIDTH}
+          height={RAG_HEIGHT}
+        />
+      </Folder>
       <Folder name="AI-Agent-Lesson-17">
         <Composition
           id="AiAgentLesson17Reels"

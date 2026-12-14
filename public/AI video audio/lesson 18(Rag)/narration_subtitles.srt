@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:15,000
+ধরো, তুমি একটি AI Chatbot-কে প্রশ্ন করলে, তোমার নিজের Company-এর Private Documentation থেকে সে কি সঠিক উত্তর দিতে পারবে? সাধারণ LLM-এর পক্ষে এটি সবসময় সম্ভব নয়। আর এই সমস্যার একটি গুরুত্বপূর্ণ সমাধান হলো RAG।
+
+2
+00:00:15,000 --> 00:00:32,000
+RAG-এর পূর্ণরূপ হলো Retrieval-Augmented Generation। এটি এমন একটি AI Architecture, যেখানে Information Retrieval এবং Language Generation একসঙ্গে কাজ করে। প্রথমে প্রয়োজনীয় তথ্য খুঁজে বের করা হয়, তারপর LLM সেই তথ্য ব্যবহার করে উত্তর তৈরি করে।
+
+3
+00:00:32,000 --> 00:00:46,000
+RAG-এর প্রথম ধাপ হলো Indexing Pipeline। এখানে আমরা PDF, Website অথবা Database থেকে Data সংগ্রহ করি। এরপর Document Processing এবং Chunking-এর মাধ্যমে বড় Document-কে ছোট ছোট Text Segment-এ ভাগ করি।
+
+4
+00:00:46,000 --> 00:01:00,000
+এরপর প্রতিটি Chunk-কে Embedding Model ব্যবহার করে Numerical Vector-এ Convert করা হয়। এই Vector-গুলো Vector Database-এ Store করা হয়। ফলে পরবর্তীতে Semantic Similarity ব্যবহার করে Relevant Information খুঁজে পাওয়া যায়।
+
+5
+00:01:00,000 --> 00:01:11,000
+এবার User যখন কোনো প্রশ্ন করে, তখন প্রশ্নটিকেও Embedding-এ Convert করা হয়। এরপর Vector Database থেকে সবচেয়ে Relevant Chunk Retrieve করা হয়। এই প্রক্রিয়াকে বলা হয় Retrieval।
+
+6
+00:01:11,000 --> 00:01:26,000
+এবার Retrieved Information বা Context, User Question-এর সঙ্গে LLM-কে দেওয়া হয়। LLM সেই Context ব্যবহার করে একটি Relevant Answer তৈরি করে। এভাবেই RAG External Knowledge-এর ভিত্তিতে উত্তর দিতে সাহায্য করে।
+
+7
+00:01:26,000 --> 00:01:38,000
+একজন AI Engineer হিসেবে তুমি LangChain, LlamaIndex, ChromaDB, Pinecone এবং PostgreSQL with pgvector-এর মতো Technology ব্যবহার করে RAG Application তৈরি করতে পারো।
+
+8
+00:01:38,000 --> 00:01:55,000
+RAG ব্যবহার করে আমরা PDF Chatbot, Company Knowledge Assistant, Customer Support Bot এবং Documentation Assistant তৈরি করতে পারি। তবে মনে রাখবে, RAG Hallucination পুরোপুরি বন্ধ করে না। তাই Retrieval এবং Answer Quality অবশ্যই Evaluate করতে হবে।
+
+9
+00:01:55,000 --> 00:02:06,000
+এখন তোমার জন্য একটি Challenge। Python, FastAPI এবং ChromaDB ব্যবহার করে নিজের একটি PDF Question Answering System তৈরি করো। তুমি কি এই Project তৈরি করতে পারবে? কমেন্টে জানাও।
+
