@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:14,000
+তুমি কি কখনো ভেবেছ, ChatGPT কীভাবে আমাদের আগের কথাগুলো মনে রেখে উত্তর দেয়? আবার কখনো কেন পুরোনো কথাগুলো ভুলে যায়? এর পেছনে রয়েছে একটি গুরুত্বপূর্ণ Concept, যার নাম Context Window।
+
+2
+00:00:14,000 --> 00:00:26,000
+Context Window হলো একটি নির্দিষ্ট পরিমাণ Tokens, যা একটি Large Language Model একবারে Input হিসেবে গ্রহণ এবং Process করতে পারে। সহজভাবে বললে, এটি হলো Model-এর Working Context-এর একটি সীমাবদ্ধ জায়গা।
+
+3
+00:00:26,000 --> 00:00:38,000
+ধরো, একটি AI Model-এর Context Window 128K Tokens। এখানে System Instructions, Conversation History, User Prompt এবং Retrieved Documents সবকিছু মিলিয়ে Context তৈরি হয়।
+
+4
+00:00:38,000 --> 00:00:57,000
+এখন প্রশ্ন হলো Token কী? Token হলো Text-এর এমন একটি Unit, যেটি Language Model Processing-এর সময় ব্যবহার করে। একটি Word কখনো একটি Token হতে পারে, আবার কখনো একাধিক Tokens-এ বিভক্ত হতে পারে। তাই মনে রাখবে, One Token is not equal to One Word।
+
+5
+00:00:57,000 --> 00:01:09,000
+Context Window বড় হলেই কিন্তু Model বেশি Intelligent হয়ে যায় না। কারণ বেশি Information Process করতে পারা এবং সেই Information সঠিকভাবে Understand ও Utilize করতে পারা দুটি আলাদা বিষয়।
+
+6
+00:01:09,000 --> 00:01:24,000
+একজন AI Engineer হিসেবে Chatbot, RAG এবং AI Agent তৈরি করার সময় Context Window Manage করতে হয়। এজন্য Conversation Summarization, Token Optimization এবং Relevant Information Retrieval-এর মতো Techniques ব্যবহার করা হয়।
+
+7
+00:01:24,000 --> 00:01:36,000
+সুতরাং Context Window শুধু একটি Technical Term নয়। এটি LLM Application Design-এর একটি গুরুত্বপূর্ণ বিষয়। তুমি যদি একজন AI Engineer হতে চাও, তাহলে Context Management অবশ্যই শিখতে হবে।
+

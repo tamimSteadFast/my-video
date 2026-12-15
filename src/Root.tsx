@@ -1,4 +1,12 @@
 import { Composition, Folder } from "remotion";
+import { ContextWindowLesson19Video } from "./videos/context-window-lesson-19/ContextWindowLesson19Video";
+import {
+  CW_FPS,
+  CW_HEIGHT,
+  CW_TOTAL_FRAMES,
+  CW_WIDTH,
+  contextWindowLesson19Schema,
+} from "./videos/context-window-lesson-19/config";
 import { RagLesson18Video } from "./videos/rag-lesson-18/RagLesson18Video";
 import { RAG_FPS, RAG_HEIGHT, RAG_TOTAL_FRAMES, RAG_WIDTH, ragLesson18Schema } from "./videos/rag-lesson-18/config";
 import { AiAgentLesson17Video } from "./videos/ai-agent-lesson-17/AiAgentLesson17Video";
@@ -305,6 +313,18 @@ import { Title } from "./videos/hello-world/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Context-Window-Lesson-19">
+        <Composition
+          id="ContextWindowLesson19Reels"
+          component={ContextWindowLesson19Video}
+          schema={contextWindowLesson19Schema}
+          defaultProps={{ hasVoiceover: true, hasSfx: true, showSubtitles: true, showSafeZoneGuides: false }}
+          durationInFrames={CW_TOTAL_FRAMES}
+          fps={CW_FPS}
+          width={CW_WIDTH}
+          height={CW_HEIGHT}
+        />
+      </Folder>
       <Folder name="RAG-Lesson-18">
         <Composition
           id="RagLesson18Reels"
