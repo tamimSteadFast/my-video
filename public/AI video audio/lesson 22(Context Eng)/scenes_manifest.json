@@ -1,0 +1,77 @@
+{
+  "title": "How Context Engineering Works - Complete Pipeline",
+  "generatedWith": "Google Gemini 3.8 Flash TTS",
+  "totalScenes": 7,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Scene 1",
+      "fileName": "scene_01_curious_scene_1.wav",
+      "emotion": "Curious",
+      "targetDuration": 12,
+      "actualDuration": 15,
+      "narration": "তুমি যদি AI Engineering শিখতে চাও, তাহলে Context Engineering কীভাবে কাজ করে, সেটি বুঝতে হবে। কারণ একটি AI Model-কে ভালো উত্তর দিতে হলে শুধু Prompt দিলেই হয় না। প্রয়োজন হয় সঠিক Information এবং Structured Context।",
+      "generated": true
+    },
+    {
+      "scene": 2,
+      "title": "Scene 2",
+      "fileName": "scene_02_explanatory_scene_2.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 15,
+      "actualDuration": 18,
+      "narration": "আমাদের Pipeline শুরু হয় Context Sources দিয়ে। এখানে প্রধানত তিন ধরনের Information থাকে। Instructions, Knowledge এবং History। Instructions AI-কে বলে কীভাবে কাজ করতে হবে। Knowledge দেয় প্রয়োজনীয় তথ্য। আর History মনে রাখতে সাহায্য করে আগের Conversation।",
+      "generated": true
+    },
+    {
+      "scene": 3,
+      "title": "Scene 3",
+      "fileName": "scene_03_analytical_scene_3.wav",
+      "emotion": "Analytical",
+      "targetDuration": 15,
+      "actualDuration": 15,
+      "narration": "এরপর আসে Context Builder। এই ধাপে বিভিন্ন Source থেকে Information সংগ্রহ করে একটি Structured Context তৈরি করা হয়। যেমন System Instructions, User Question, Relevant Documents এবং Previous Conversation একসঙ্গে সাজানো হয়।",
+      "generated": true
+    },
+    {
+      "scene": 4,
+      "title": "Scene 4",
+      "fileName": "scene_04_educational_scene_4.wav",
+      "emotion": "Educational",
+      "targetDuration": 15,
+      "actualDuration": 15,
+      "narration": "এরপর Context Selection। মনে করো, তোমার Knowledge Base-এ দশ হাজার Document আছে। কিন্তু User শুধু Return Policy জানতে চেয়েছে। তাহলে সব Document AI-কে দেওয়ার প্রয়োজন নেই। বরং সবচেয়ে Relevant Information নির্বাচন করতে হবে।",
+      "generated": true
+    },
+    {
+      "scene": 5,
+      "title": "Scene 5",
+      "fileName": "scene_05_explanatory_scene_5.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 15,
+      "actualDuration": 15,
+      "narration": "এখন নির্বাচিত Context পাঠানো হয় LLM Model-এর কাছে। Model User Question, Instructions এবং Context বিশ্লেষণ করে একটি Response Generate করে। এভাবেই AI প্রয়োজনীয় External Knowledge ব্যবহার করে উত্তর তৈরি করতে পারে।",
+      "generated": true
+    },
+    {
+      "scene": 6,
+      "title": "Scene 6",
+      "fileName": "scene_06_analytical_scene_6.wav",
+      "emotion": "Analytical",
+      "targetDuration": 15,
+      "actualDuration": 13,
+      "narration": "কিন্তু AI-এর Generated Output সবসময় সঠিক হবে, এমন নিশ্চয়তা নেই। তাই আমাদের প্রয়োজন Quality Evaluation। এখানে Accuracy, Relevance, Groundedness, Completeness এবং Safety যাচাই করা হয়।",
+      "generated": true
+    },
+    {
+      "scene": 7,
+      "title": "Scene 7",
+      "fileName": "scene_07_inspirational_scene_7.wav",
+      "emotion": "Inspirational",
+      "targetDuration": 15,
+      "actualDuration": 18,
+      "narration": "একজন AI Engineer হিসেবে তোমার দায়িত্ব শুধু LLM API Call করা নয়। বরং সঠিক Information সংগ্রহ, Context তৈরি, Relevant Data নির্বাচন এবং Output Evaluate করে Reliable AI Application তৈরি করা। এটাই Context Engineering Pipeline-এর মূল ধারণা।",
+      "generated": true
+    }
+  ]
+}

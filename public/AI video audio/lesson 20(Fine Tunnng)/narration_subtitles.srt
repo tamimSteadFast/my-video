@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:14,000
+আমরা ChatGPT-এর মতো Powerful AI Model ব্যবহার করছি। কিন্তু কখনো কি ভেবেছ, একটি General-purpose AI Model-কে কীভাবে নির্দিষ্ট একটি কাজের জন্য আরও দক্ষ করে তোলা যায়? এই প্রক্রিয়ার নাম Fine-Tuning।
+
+2
+00:00:14,000 --> 00:00:27,000
+Fine-Tuning হলো একটি Pre-trained Large Language Model-কে ছোট একটি Task-specific Dataset দিয়ে আরও Train করার প্রক্রিয়া। এর মাধ্যমে Model-কে নির্দিষ্ট Domain অথবা Task-এর জন্য Adapt করা যায়।
+
+3
+00:00:27,000 --> 00:00:44,000
+ধরো, একটি LLM ইতোমধ্যে General Knowledge দিয়ে Pre-train করা হয়েছে। কিন্তু তুমি চাও, এটি বিশেষভাবে Customer Support-এর প্রশ্নের উত্তর দিক। তখন Customer Support-এর Question এবং Answer Dataset ব্যবহার করে Model-টিকে Fine-Tune করতে পারো।
+
+4
+00:00:44,000 --> 00:00:57,000
+Fine-Tuning-এর সাধারণ Workflow হলো Pre-trained Model নির্বাচন, Task-specific Dataset তৈরি, Data Preparation, Model Training এবং Evaluation। Training-এর সময় Model-এর Trainable Parameters আপডেট করা হয়।
+
+5
+00:00:57,000 --> 00:01:13,000
+Fine-Tuning-এর কয়েকটি গুরুত্বপূর্ণ Technique রয়েছে। যেমন Full Fine-Tuning, Parameter-Efficient Fine-Tuning, LoRA এবং QLoRA। বিশেষ করে LoRA এবং QLoRA তুলনামূলক কম Resource ব্যবহার করে Model Adapt করতে সাহায্য করে।
+
+6
+00:01:13,000 --> 00:01:27,000
+তবে প্রতিটি সমস্যার সমাধান Fine-Tuning নয়। Prompt Engineering দিয়ে Instruction পরিবর্তন করা যায়। RAG ব্যবহার করে External Knowledge যুক্ত করা যায়। আর Fine-Tuning ব্যবহার করা যায় নির্দিষ্ট Task এবং Behaviour উন্নত করার জন্য।
+
+7
+00:01:27,000 --> 00:01:44,000
+একজন AI Engineer হিসেবে আমাদের জানতে হবে কখন Fine-Tuning ব্যবহার করতে হবে এবং কখন Prompt Engineering অথবা RAG যথেষ্ট। কারণ ভালো Engineering মানে শুধু Powerful Model তৈরি করা নয়, বরং সঠিক সমস্যার জন্য সঠিক Solution নির্বাচন করা।
+
+8
+00:01:44,000 --> 00:01:55,000
+পরবর্তী সময়ে আমরা Practical Fine-Tuning শিখব Hugging Face, LoRA এবং QLoRA ব্যবহার করে। AI Engineering শেখার এই Journey-তে যুক্ত থাকতে আমাদের সঙ্গে থাকো।
+

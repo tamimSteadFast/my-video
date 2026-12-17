@@ -1,4 +1,28 @@
 import { Composition, Folder } from "remotion";
+import { ContextEngineeringLesson22Video } from "./videos/context-engineering-lesson-22/ContextEngineeringLesson22Video";
+import {
+  CE_FPS,
+  CE_HEIGHT,
+  CE_TOTAL_FRAMES,
+  CE_WIDTH,
+  contextEngineeringLesson22Schema,
+} from "./videos/context-engineering-lesson-22/config";
+import { PromptEngineeringLesson21Video } from "./videos/prompt-engineering-lesson-21/PromptEngineeringLesson21Video";
+import {
+  PE_FPS,
+  PE_HEIGHT,
+  PE_TOTAL_FRAMES,
+  PE_WIDTH,
+  promptEngineeringLesson21Schema,
+} from "./videos/prompt-engineering-lesson-21/config";
+import { FineTuningLesson20Video } from "./videos/fine-tuning-lesson-20/FineTuningLesson20Video";
+import {
+  FT_FPS,
+  FT_HEIGHT,
+  FT_TOTAL_FRAMES,
+  FT_WIDTH,
+  fineTuningLesson20Schema,
+} from "./videos/fine-tuning-lesson-20/config";
 import { ContextWindowLesson19Video } from "./videos/context-window-lesson-19/ContextWindowLesson19Video";
 import {
   CW_FPS,
@@ -313,6 +337,42 @@ import { Title } from "./videos/hello-world/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Context-Engineering-Lesson-22">
+        <Composition
+          id="ContextEngineeringLesson22Reels"
+          component={ContextEngineeringLesson22Video}
+          schema={contextEngineeringLesson22Schema}
+          defaultProps={{ hasVoiceover: true, hasSfx: true, showSubtitles: true, showSafeZoneGuides: false }}
+          durationInFrames={CE_TOTAL_FRAMES}
+          fps={CE_FPS}
+          width={CE_WIDTH}
+          height={CE_HEIGHT}
+        />
+      </Folder>
+      <Folder name="Prompt-Engineering-Lesson-21">
+        <Composition
+          id="PromptEngineeringLesson21Reels"
+          component={PromptEngineeringLesson21Video}
+          schema={promptEngineeringLesson21Schema}
+          defaultProps={{ hasVoiceover: true, hasSfx: true, showSubtitles: true, showSafeZoneGuides: false }}
+          durationInFrames={PE_TOTAL_FRAMES}
+          fps={PE_FPS}
+          width={PE_WIDTH}
+          height={PE_HEIGHT}
+        />
+      </Folder>
+      <Folder name="Fine-Tuning-Lesson-20">
+        <Composition
+          id="FineTuningLesson20Reels"
+          component={FineTuningLesson20Video}
+          schema={fineTuningLesson20Schema}
+          defaultProps={{ hasVoiceover: true, hasSfx: true, showSubtitles: true, showSafeZoneGuides: false }}
+          durationInFrames={FT_TOTAL_FRAMES}
+          fps={FT_FPS}
+          width={FT_WIDTH}
+          height={FT_HEIGHT}
+        />
+      </Folder>
       <Folder name="Context-Window-Lesson-19">
         <Composition
           id="ContextWindowLesson19Reels"

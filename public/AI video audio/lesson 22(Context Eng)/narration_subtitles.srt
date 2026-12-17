@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:15,000
+তুমি যদি AI Engineering শিখতে চাও, তাহলে Context Engineering কীভাবে কাজ করে, সেটি বুঝতে হবে। কারণ একটি AI Model-কে ভালো উত্তর দিতে হলে শুধু Prompt দিলেই হয় না। প্রয়োজন হয় সঠিক Information এবং Structured Context।
+
+2
+00:00:15,000 --> 00:00:33,000
+আমাদের Pipeline শুরু হয় Context Sources দিয়ে। এখানে প্রধানত তিন ধরনের Information থাকে। Instructions, Knowledge এবং History। Instructions AI-কে বলে কীভাবে কাজ করতে হবে। Knowledge দেয় প্রয়োজনীয় তথ্য। আর History মনে রাখতে সাহায্য করে আগের Conversation।
+
+3
+00:00:33,000 --> 00:00:48,000
+এরপর আসে Context Builder। এই ধাপে বিভিন্ন Source থেকে Information সংগ্রহ করে একটি Structured Context তৈরি করা হয়। যেমন System Instructions, User Question, Relevant Documents এবং Previous Conversation একসঙ্গে সাজানো হয়।
+
+4
+00:00:48,000 --> 00:01:03,000
+এরপর Context Selection। মনে করো, তোমার Knowledge Base-এ দশ হাজার Document আছে। কিন্তু User শুধু Return Policy জানতে চেয়েছে। তাহলে সব Document AI-কে দেওয়ার প্রয়োজন নেই। বরং সবচেয়ে Relevant Information নির্বাচন করতে হবে।
+
+5
+00:01:03,000 --> 00:01:18,000
+এখন নির্বাচিত Context পাঠানো হয় LLM Model-এর কাছে। Model User Question, Instructions এবং Context বিশ্লেষণ করে একটি Response Generate করে। এভাবেই AI প্রয়োজনীয় External Knowledge ব্যবহার করে উত্তর তৈরি করতে পারে।
+
+6
+00:01:18,000 --> 00:01:31,000
+কিন্তু AI-এর Generated Output সবসময় সঠিক হবে, এমন নিশ্চয়তা নেই। তাই আমাদের প্রয়োজন Quality Evaluation। এখানে Accuracy, Relevance, Groundedness, Completeness এবং Safety যাচাই করা হয়।
+
+7
+00:01:31,000 --> 00:01:49,000
+একজন AI Engineer হিসেবে তোমার দায়িত্ব শুধু LLM API Call করা নয়। বরং সঠিক Information সংগ্রহ, Context তৈরি, Relevant Data নির্বাচন এবং Output Evaluate করে Reliable AI Application তৈরি করা। এটাই Context Engineering Pipeline-এর মূল ধারণা।
+

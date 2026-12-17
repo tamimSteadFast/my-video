@@ -1,0 +1,87 @@
+{
+  "title": "What is Fine-Tuning in AI?",
+  "generatedWith": "Google Gemini 3.8 Flash TTS",
+  "totalScenes": 8,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Scene 1",
+      "fileName": "scene_01_curious_scene_1.wav",
+      "emotion": "Curious",
+      "targetDuration": 12,
+      "actualDuration": 14,
+      "narration": "আমরা ChatGPT-এর মতো Powerful AI Model ব্যবহার করছি। কিন্তু কখনো কি ভেবেছ, একটি General-purpose AI Model-কে কীভাবে নির্দিষ্ট একটি কাজের জন্য আরও দক্ষ করে তোলা যায়? এই প্রক্রিয়ার নাম Fine-Tuning।",
+      "generated": true
+    },
+    {
+      "scene": 2,
+      "title": "Scene 2",
+      "fileName": "scene_02_explanatory_scene_2.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 15,
+      "actualDuration": 13,
+      "narration": "Fine-Tuning হলো একটি Pre-trained Large Language Model-কে ছোট একটি Task-specific Dataset দিয়ে আরও Train করার প্রক্রিয়া। এর মাধ্যমে Model-কে নির্দিষ্ট Domain অথবা Task-এর জন্য Adapt করা যায়।",
+      "generated": true
+    },
+    {
+      "scene": 3,
+      "title": "Scene 3",
+      "fileName": "scene_03_educational_scene_3.wav",
+      "emotion": "Educational",
+      "targetDuration": 15,
+      "actualDuration": 17,
+      "narration": "ধরো, একটি LLM ইতোমধ্যে General Knowledge দিয়ে Pre-train করা হয়েছে। কিন্তু তুমি চাও, এটি বিশেষভাবে Customer Support-এর প্রশ্নের উত্তর দিক। তখন Customer Support-এর Question এবং Answer Dataset ব্যবহার করে Model-টিকে Fine-Tune করতে পারো।",
+      "generated": true
+    },
+    {
+      "scene": 4,
+      "title": "Scene 4",
+      "fileName": "scene_04_analytical_scene_4.wav",
+      "emotion": "Analytical",
+      "targetDuration": 15,
+      "actualDuration": 13,
+      "narration": "Fine-Tuning-এর সাধারণ Workflow হলো Pre-trained Model নির্বাচন, Task-specific Dataset তৈরি, Data Preparation, Model Training এবং Evaluation। Training-এর সময় Model-এর Trainable Parameters আপডেট করা হয়।",
+      "generated": true
+    },
+    {
+      "scene": 5,
+      "title": "Scene 5",
+      "fileName": "scene_05_explanatory_scene_5.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 15,
+      "actualDuration": 16,
+      "narration": "Fine-Tuning-এর কয়েকটি গুরুত্বপূর্ণ Technique রয়েছে। যেমন Full Fine-Tuning, Parameter-Efficient Fine-Tuning, LoRA এবং QLoRA। বিশেষ করে LoRA এবং QLoRA তুলনামূলক কম Resource ব্যবহার করে Model Adapt করতে সাহায্য করে।",
+      "generated": true
+    },
+    {
+      "scene": 6,
+      "title": "Scene 6",
+      "fileName": "scene_06_analytical_scene_6.wav",
+      "emotion": "Analytical",
+      "targetDuration": 18,
+      "actualDuration": 14,
+      "narration": "তবে প্রতিটি সমস্যার সমাধান Fine-Tuning নয়। Prompt Engineering দিয়ে Instruction পরিবর্তন করা যায়। RAG ব্যবহার করে External Knowledge যুক্ত করা যায়। আর Fine-Tuning ব্যবহার করা যায় নির্দিষ্ট Task এবং Behaviour উন্নত করার জন্য।",
+      "generated": true
+    },
+    {
+      "scene": 7,
+      "title": "Scene 7",
+      "fileName": "scene_07_professional_scene_7.wav",
+      "emotion": "Professional",
+      "targetDuration": 15,
+      "actualDuration": 17,
+      "narration": "একজন AI Engineer হিসেবে আমাদের জানতে হবে কখন Fine-Tuning ব্যবহার করতে হবে এবং কখন Prompt Engineering অথবা RAG যথেষ্ট। কারণ ভালো Engineering মানে শুধু Powerful Model তৈরি করা নয়, বরং সঠিক সমস্যার জন্য সঠিক Solution নির্বাচন করা।",
+      "generated": true
+    },
+    {
+      "scene": 8,
+      "title": "Scene 8",
+      "fileName": "scene_08_inspirational_scene_8.wav",
+      "emotion": "Inspirational",
+      "targetDuration": 10,
+      "actualDuration": 11,
+      "narration": "পরবর্তী সময়ে আমরা Practical Fine-Tuning শিখব Hugging Face, LoRA এবং QLoRA ব্যবহার করে। AI Engineering শেখার এই Journey-তে যুক্ত থাকতে আমাদের সঙ্গে থাকো।",
+      "generated": true
+    }
+  ]
+}
