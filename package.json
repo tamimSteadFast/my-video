@@ -73,7 +73,8 @@
     "render:lesson20:reels": "remotion render FineTuningLesson20Reels out/lesson-20/fine-tuning-lesson-20-reels-1080x1920.mp4 --codec=h264",
     "render:lesson21:reels": "remotion render PromptEngineeringLesson21Reels out/lesson-21/prompt-engineering-lesson-21-reels-1080x1920.mp4 --codec=h264",
     "render:lesson22:reels": "remotion render ContextEngineeringLesson22Reels out/lesson-22/context-engineering-lesson-22-reels-1080x1920.mp4 --codec=h264",
-    "render:lesson23:reels": "remotion render HarnessEngineeringLesson23Reels out/lesson-23/harness-engineering-lesson-23-reels-1080x1920.mp4 --codec=h264"
+    "render:lesson23:reels": "remotion render HarnessEngineeringLesson23Reels out/lesson-23/harness-engineering-lesson-23-reels-1080x1920.mp4 --codec=h264",
+    "render:lesson24:reels": "remotion render InferenceEngineeringLesson24Reels out/lesson-24/inference-engineering-lesson-24-reels-1080x1920.mp4 --codec=h264"
   },
   "allowScripts": {
     "esbuild": false

@@ -1,4 +1,12 @@
 import { Composition, Folder } from "remotion";
+import { InferenceEngineeringLesson24Video } from "./videos/inference-engineering-lesson-24/InferenceEngineeringLesson24Video";
+import {
+  INF24_FPS,
+  INF24_HEIGHT,
+  INF24_TOTAL_FRAMES,
+  INF24_WIDTH,
+  inferenceEngineeringLesson24Schema,
+} from "./videos/inference-engineering-lesson-24/config";
 import { ContextEngineeringLesson22Video } from "./videos/context-engineering-lesson-22/ContextEngineeringLesson22Video";
 import {
   CE_FPS,
@@ -345,6 +353,23 @@ import { Title } from "./videos/hello-world/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Inference-Engineering-Lesson-24">
+        <Composition
+          id="InferenceEngineeringLesson24Reels"
+          component={InferenceEngineeringLesson24Video}
+          schema={inferenceEngineeringLesson24Schema}
+          defaultProps={{
+            hasVoiceover: true,
+            hasSfx: true,
+            showSubtitles: true,
+            showSafeZoneGuides: false,
+          }}
+          durationInFrames={INF24_TOTAL_FRAMES}
+          fps={INF24_FPS}
+          width={INF24_WIDTH}
+          height={INF24_HEIGHT}
+        />
+      </Folder>
       <Folder name="Context-Engineering-Lesson-22">
         <Composition
           id="ContextEngineeringLesson22Reels"
