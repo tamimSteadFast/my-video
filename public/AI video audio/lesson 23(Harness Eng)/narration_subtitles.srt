@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:15,000
+ধরো, তুমি একটি Powerful AI Model ব্যবহার করে একটি AI Coding Agent তৈরি করলে। কিন্তু সেই Agent কি নিজে থেকেই একটি সম্পূর্ণ Software Project নির্ভরযোগ্যভাবে তৈরি করতে পারবে? বাস্তবে বিষয়টি এত সহজ নয়।
+
+2
+00:00:15,000 --> 00:00:31,000
+এখানেই চলে আসে Harness Engineering। Harness Engineering হলো এমন একটি Engineering Practice, যেখানে AI Model-এর চারপাশে প্রয়োজনীয় Infrastructure তৈরি করা হয়, যাতে AI Agent দীর্ঘ এবং জটিল Task নির্ভরযোগ্যভাবে সম্পন্ন করতে পারে।
+
+3
+00:00:31,000 --> 00:00:46,000
+একটি AI Agent Harness-এর গুরুত্বপূর্ণ Component হলো Agent Loop। এখানে Agent প্রথমে Plan করে, এরপর Action নেয়, Result Observe করে এবং নিজের কাজ Evaluate করে। প্রয়োজন হলে আবার একই Process Repeat করে।
+
+4
+00:00:46,000 --> 00:01:01,000
+দ্বিতীয় গুরুত্বপূর্ণ বিষয় হলো Tool Definitions। AI Agent-কে Database, API, File System অথবা External Service ব্যবহার করতে হলে আমাদের নির্দিষ্ট Tools এবং তাদের Input ও Output Schema Define করে দিতে হয়।
+
+5
+00:01:01,000 --> 00:01:16,000
+তৃতীয় বিষয় হলো Context এবং Memory Management। একটি Long-running Agent যেন আগের কাজ, গুরুত্বপূর্ণ Decision এবং Current Task সম্পর্কে প্রয়োজনীয় তথ্য ধরে রাখতে পারে, সেজন্য Context এবং Memory সঠিকভাবে Manage করতে হয়।
+
+6
+00:01:16,000 --> 00:01:28,000
+এরপর আসে Permissions, Sandbox এবং Guardrails। এগুলো নিশ্চিত করে Agent কোন Resource Access করতে পারবে, কোথায় Code Execute করতে পারবে এবং কোন ধরনের Action নেওয়া থেকে বিরত থাকতে হবে।
+
+7
+00:01:28,000 --> 00:01:41,000
+আরেকটি গুরুত্বপূর্ণ Component হলো Feedback Mechanism। Tests, Linters এবং Evals ব্যবহার করে Agent নিজের তৈরি করা Result যাচাই করতে পারে। কোনো Error পাওয়া গেলে সেই Feedback ব্যবহার করে আবার কাজ করতে পারে।
+
+8
+00:01:41,000 --> 00:01:57,000
+ধরো, তুমি একটি AI Coding Agent তৈরি করেছ। User একটি Authentication System তৈরি করতে বলল। Agent Code লিখবে, Tests চালাবে, Error খুঁজবে এবং প্রয়োজন হলে Code সংশোধন করবে। এই পুরো Process-কে Reliable করে তোলে তার Harness।
+
+9
+00:01:57,000 --> 00:02:15,000
+মনে রাখবে, একটি Powerful AI Model থাকলেই Powerful AI Agent তৈরি হয় না। ভালো Agent তৈরির জন্য Model-এর পাশাপাশি ভালো Tools, Context Management, Security এবং Feedback System প্রয়োজন। আর এই পুরো Engineering Discipline-ই হলো Harness Engineering।
+
+10
+00:02:15,000 --> 00:02:26,000
+তুমি যদি AI Engineering শিখতে চাও, তাহলে শুধু LLM ব্যবহার শেখার মধ্যে সীমাবদ্ধ থেকো না। কীভাবে Reliable AI Agent তৈরি করতে হয়, সেটিও শেখো। পরবর্তী ভিডিওতে আবার দেখা হবে।
+

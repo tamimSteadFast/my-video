@@ -23,6 +23,14 @@ import {
   FT_WIDTH,
   fineTuningLesson20Schema,
 } from "./videos/fine-tuning-lesson-20/config";
+import { HarnessEngineeringLesson23Video } from "./videos/harness-engineering-lesson-23/HarnessEngineeringLesson23Video";
+import {
+  HE_FPS,
+  HE_HEIGHT,
+  HE_TOTAL_FRAMES,
+  HE_WIDTH,
+  harnessEngineeringLesson23Schema,
+} from "./videos/harness-engineering-lesson-23/config";
 import { ContextWindowLesson19Video } from "./videos/context-window-lesson-19/ContextWindowLesson19Video";
 import {
   CW_FPS,
@@ -371,6 +379,23 @@ export const RemotionRoot: React.FC = () => {
           fps={FT_FPS}
           width={FT_WIDTH}
           height={FT_HEIGHT}
+        />
+      </Folder>
+      <Folder name="Harness-Engineering-Lesson-23">
+        <Composition
+          id="HarnessEngineeringLesson23Reels"
+          component={HarnessEngineeringLesson23Video}
+          schema={harnessEngineeringLesson23Schema}
+          defaultProps={{
+            hasVoiceover: true,
+            hasSfx: true,
+            showSubtitles: true,
+            showSafeZoneGuides: false,
+          }}
+          durationInFrames={HE_TOTAL_FRAMES}
+          fps={HE_FPS}
+          width={HE_WIDTH}
+          height={HE_HEIGHT}
         />
       </Folder>
       <Folder name="Context-Window-Lesson-19">
