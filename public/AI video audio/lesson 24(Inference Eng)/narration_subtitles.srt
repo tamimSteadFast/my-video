@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:17,000
+আমরা প্রতিদিন ChatGPT ব্যবহার করছি। কিন্তু কখনো কি ভেবেছ, লক্ষ লক্ষ User যখন একসঙ্গে AI-কে প্রশ্ন করে, তখন AI কীভাবে এত দ্রুত Response দেয়? এর পেছনে কাজ করে একটি গুরুত্বপূর্ণ Engineering Discipline, যার নাম Inference Engineering।
+
+2
+00:00:17,000 --> 00:00:33,000
+Inference Engineering হলো Generative AI Model-কে Production Environment-এ দ্রুত, কম খরচে এবং Reliable ভাবে চালানোর Engineering Practice। এর লক্ষ্য হলো Latency কমানো, Throughput বাড়ানো এবং Infrastructure Cost নিয়ন্ত্রণ করা।
+
+3
+00:00:33,000 --> 00:00:46,000
+প্রথমে Training এবং Inference-এর পার্থক্য বুঝতে হবে। Training-এর সময় Model-কে Data দিয়ে শেখানো হয়। আর Inference-এর সময় সেই Trained Model ব্যবহার করে User-এর Input থেকে নতুন Output তৈরি করা হয়।
+
+4
+00:00:46,000 --> 00:01:03,000
+Inference Engineering-এর একটি গুরুত্বপূর্ণ অংশ হলো GPU Optimization। GPU-এর Parallel Computing Capability ব্যবহার করে Matrix Multiplication দ্রুত সম্পন্ন করা হয়। এখানে CUDA, GPU Memory এবং Kernel Optimization গুরুত্বপূর্ণ ভূমিকা পালন করে।
+
+5
+00:01:03,000 --> 00:01:20,000
+Performance বাড়ানোর জন্য ব্যবহার করা হয় Batching, Quantization এবং KV Cache। Batching একসঙ্গে একাধিক Request Process করতে সাহায্য করে। Quantization Model-এর Memory Usage কমাতে পারে। আর KV Cache আগের Computation Reuse করে Generation দ্রুত করতে সাহায্য করে।
+
+6
+00:01:20,000 --> 00:01:34,000
+Production Environment-এ হাজার হাজার User-এর Request Handle করতে Model Serving এবং Kubernetes Autoscaling ব্যবহার করা হয়। vLLM, SGLang, Docker এবং Kubernetes এই ধরনের Infrastructure তৈরিতে গুরুত্বপূর্ণ Technology।
+
+7
+00:01:34,000 --> 00:01:49,000
+একজন Inference Engineer Latency, Time To First Token, Throughput, Tokens Per Second এবং GPU Utilization-এর মতো Performance Metrics Monitor করেন। কারণ শুধু Model চালু রাখাই যথেষ্ট নয়, Model-কে Efficient ভাবে চালাতে হয়।
+
+8
+00:01:49,000 --> 00:02:06,000
+একজন AI Engineer হিসেবে Inference Engineering শেখা তোমাকে Production-Ready AI System তৈরি করতে সাহায্য করবে। আমাদের পরবর্তী লক্ষ্য হবে Python, FastAPI, vLLM এবং Docker ব্যবহার করে একটি Real-world LLM Inference API তৈরি করা।
+
