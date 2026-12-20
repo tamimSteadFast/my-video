@@ -1,0 +1,97 @@
+{
+  "title": "Role & Behavior in System Prompting",
+  "generatedWith": "Google Gemini 3.8 Flash TTS",
+  "totalScenes": 9,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Scene 1",
+      "fileName": "scene_01_curious_scene_1.wav",
+      "emotion": "Curious",
+      "targetDuration": 10,
+      "actualDuration": 14,
+      "narration": "তুমি কি কখনো ভেবেছ, একই AI Model কীভাবে একজন Teacher, Software Engineer অথবা Interviewer হিসেবে কাজ করতে পারে? এর পেছনে রয়েছে System Prompting-এর একটি গুরুত্বপূর্ণ Concept, Role and Behavior।",
+      "generated": true
+    },
+    {
+      "scene": 2,
+      "title": "Scene 2",
+      "fileName": "scene_02_explanatory_scene_2.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 15,
+      "actualDuration": 18,
+      "narration": "Role and Behavior হলো System Prompting-এর এমন একটি অংশ, যার মাধ্যমে আমরা AI Model-এর পরিচয়, Personality এবং Overall Behavior নির্ধারণ করি। অর্থাৎ AI কী হিসেবে কাজ করবে এবং কীভাবে ব্যবহারকারীর সঙ্গে Interaction করবে, সেটি আমরা Instruction দিয়ে নির্ধারণ করি।",
+      "generated": true
+    },
+    {
+      "scene": 3,
+      "title": "Scene 3",
+      "fileName": "scene_03_educational_scene_3.wav",
+      "emotion": "Educational",
+      "targetDuration": 15,
+      "actualDuration": 13,
+      "narration": "প্রথমে বুঝি Role। Role নির্ধারণ করে AI কী হিসেবে কাজ করবে। যেমন, You are a Senior Software Engineer। এখানে আমরা AI-কে একজন Senior Software Engineer-এর Role দিয়েছি।",
+      "generated": true
+    },
+    {
+      "scene": 4,
+      "title": "Scene 4",
+      "fileName": "scene_04_analytical_scene_4.wav",
+      "emotion": "Analytical",
+      "targetDuration": 15,
+      "actualDuration": 14,
+      "narration": "এরপর Personality। Personality নির্ধারণ করে AI-এর ব্যক্তিত্ব কেমন হবে। যেমন Friendly, Analytical, Professional অথবা Patient। এর ফলে AI-এর Communication Style আরও Consistent রাখা যায়।",
+      "generated": true
+    },
+    {
+      "scene": 5,
+      "title": "Scene 5",
+      "fileName": "scene_05_explanatory_scene_5.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 15,
+      "actualDuration": 11,
+      "narration": "Behavior নির্ধারণ করে AI কীভাবে কাজ করবে। যেমন, প্রতিটি Concept Step by Step Explain করবে, Practical Example দেবে এবং Code-এর ভুলগুলো Identify করবে।",
+      "generated": true
+    },
+    {
+      "scene": 6,
+      "title": "Scene 6",
+      "fileName": "scene_06_engaging_scene_6.wav",
+      "emotion": "Engaging",
+      "targetDuration": 15,
+      "actualDuration": 18,
+      "narration": "ধরো, আমরা একটি AI Educational Platform তৈরি করছি। সেখানে AI Teacher শিক্ষার্থীদের শেখাবে, AI Code Reviewer Programming-এর ভুল খুঁজবে এবং AI Interviewer Interview নেবে। একই LLM ব্যবহার করলেও তাদের System Prompt আলাদা হবে।",
+      "generated": true
+    },
+    {
+      "scene": 7,
+      "title": "Scene 7",
+      "fileName": "scene_07_technical_scene_7.wav",
+      "emotion": "Technical",
+      "targetDuration": 15,
+      "actualDuration": 13,
+      "narration": "একজন AI Engineer হিসেবে আমরা এই Instruction-গুলো Backend Application থেকে LLM API-তে পাঠাতে পারি। ফলে একই AI Model ব্যবহার করে বিভিন্ন Purpose-এর Intelligent Application তৈরি করা সম্ভব।",
+      "generated": true
+    },
+    {
+      "scene": 8,
+      "title": "Scene 8",
+      "fileName": "scene_08_inspirational_scene_8.wav",
+      "emotion": "Inspirational",
+      "targetDuration": 15,
+      "actualDuration": 12,
+      "narration": "তবে মনে রাখবে, System Prompt AI-এর Behavior Guide করে, কিন্তু সবসময় শতভাগ নির্ভুল Output নিশ্চিত করে না। তাই Production Application-এ Testing, Validation এবং Safety গুরুত্বপূর্ণ।",
+      "generated": true
+    },
+    {
+      "scene": 9,
+      "title": "Scene 9",
+      "fileName": "scene_09_energetic_scene_9.wav",
+      "emotion": "Energetic",
+      "targetDuration": 10,
+      "actualDuration": 14,
+      "narration": "আজকের Lesson থেকে মনে রাখবে, Role নির্ধারণ করে AI কে, Personality নির্ধারণ করে AI কেমন, আর Behavior নির্ধারণ করে AI কীভাবে কাজ করবে। পরবর্তী Lesson-এ আমরা শিখব Context সম্পর্কে।",
+      "generated": true
+    }
+  ]
+}

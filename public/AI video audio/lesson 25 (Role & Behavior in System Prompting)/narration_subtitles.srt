@@ -1,0 +1,36 @@
+1
+00:00:00,000 --> 00:00:14,000
+তুমি কি কখনো ভেবেছ, একই AI Model কীভাবে একজন Teacher, Software Engineer অথবা Interviewer হিসেবে কাজ করতে পারে? এর পেছনে রয়েছে System Prompting-এর একটি গুরুত্বপূর্ণ Concept, Role and Behavior।
+
+2
+00:00:14,000 --> 00:00:32,000
+Role and Behavior হলো System Prompting-এর এমন একটি অংশ, যার মাধ্যমে আমরা AI Model-এর পরিচয়, Personality এবং Overall Behavior নির্ধারণ করি। অর্থাৎ AI কী হিসেবে কাজ করবে এবং কীভাবে ব্যবহারকারীর সঙ্গে Interaction করবে, সেটি আমরা Instruction দিয়ে নির্ধারণ করি।
+
+3
+00:00:32,000 --> 00:00:45,000
+প্রথমে বুঝি Role। Role নির্ধারণ করে AI কী হিসেবে কাজ করবে। যেমন, You are a Senior Software Engineer। এখানে আমরা AI-কে একজন Senior Software Engineer-এর Role দিয়েছি।
+
+4
+00:00:45,000 --> 00:00:59,000
+এরপর Personality। Personality নির্ধারণ করে AI-এর ব্যক্তিত্ব কেমন হবে। যেমন Friendly, Analytical, Professional অথবা Patient। এর ফলে AI-এর Communication Style আরও Consistent রাখা যায়।
+
+5
+00:00:59,000 --> 00:01:10,000
+Behavior নির্ধারণ করে AI কীভাবে কাজ করবে। যেমন, প্রতিটি Concept Step by Step Explain করবে, Practical Example দেবে এবং Code-এর ভুলগুলো Identify করবে।
+
+6
+00:01:10,000 --> 00:01:28,000
+ধরো, আমরা একটি AI Educational Platform তৈরি করছি। সেখানে AI Teacher শিক্ষার্থীদের শেখাবে, AI Code Reviewer Programming-এর ভুল খুঁজবে এবং AI Interviewer Interview নেবে। একই LLM ব্যবহার করলেও তাদের System Prompt আলাদা হবে।
+
+7
+00:01:28,000 --> 00:01:41,000
+একজন AI Engineer হিসেবে আমরা এই Instruction-গুলো Backend Application থেকে LLM API-তে পাঠাতে পারি। ফলে একই AI Model ব্যবহার করে বিভিন্ন Purpose-এর Intelligent Application তৈরি করা সম্ভব।
+
+8
+00:01:41,000 --> 00:01:53,000
+তবে মনে রাখবে, System Prompt AI-এর Behavior Guide করে, কিন্তু সবসময় শতভাগ নির্ভুল Output নিশ্চিত করে না। তাই Production Application-এ Testing, Validation এবং Safety গুরুত্বপূর্ণ।
+
+9
+00:01:53,000 --> 00:02:07,000
+আজকের Lesson থেকে মনে রাখবে, Role নির্ধারণ করে AI কে, Personality নির্ধারণ করে AI কেমন, আর Behavior নির্ধারণ করে AI কীভাবে কাজ করবে। পরবর্তী Lesson-এ আমরা শিখব Context সম্পর্কে।
+
