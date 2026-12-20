@@ -1,4 +1,12 @@
 import { Composition, Folder } from "remotion";
+import { ConstrainingPromptsLesson26Video } from "./videos/constraining-prompts-lesson-26/ConstrainingPromptsLesson26Video";
+import {
+  CP26_FPS,
+  CP26_HEIGHT,
+  CP26_TOTAL_FRAMES,
+  CP26_WIDTH,
+  constrainingPromptsLesson26Schema,
+} from "./videos/constraining-prompts-lesson-26/config";
 import { RoleBehaviorLesson25Video } from "./videos/role-behavior-lesson-25/RoleBehaviorLesson25Video";
 import {
   RB25_FPS,
@@ -361,6 +369,23 @@ import { Title } from "./videos/hello-world/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Constraining-Prompts-Lesson-26">
+        <Composition
+          id="ConstrainingPromptsLesson26Reels"
+          component={ConstrainingPromptsLesson26Video}
+          schema={constrainingPromptsLesson26Schema}
+          defaultProps={{
+            hasVoiceover: true,
+            hasSfx: true,
+            showSubtitles: true,
+            showSafeZoneGuides: false,
+          }}
+          durationInFrames={CP26_TOTAL_FRAMES}
+          fps={CP26_FPS}
+          width={CP26_WIDTH}
+          height={CP26_HEIGHT}
+        />
+      </Folder>
       <Folder name="Role-Behavior-Lesson-25">
         <Composition
           id="RoleBehaviorLesson25Reels"

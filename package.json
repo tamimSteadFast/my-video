@@ -75,7 +75,8 @@
     "render:lesson22:reels": "remotion render ContextEngineeringLesson22Reels out/lesson-22/context-engineering-lesson-22-reels-1080x1920.mp4 --codec=h264",
     "render:lesson23:reels": "remotion render HarnessEngineeringLesson23Reels out/lesson-23/harness-engineering-lesson-23-reels-1080x1920.mp4 --codec=h264",
     "render:lesson24:reels": "remotion render InferenceEngineeringLesson24Reels out/lesson-24/inference-engineering-lesson-24-reels-1080x1920.mp4 --codec=h264",
-    "render:lesson25:reels": "remotion render RoleBehaviorLesson25Reels out/lesson-25/role-behavior-lesson-25-reels-1080x1920.mp4 --codec=h264"
+    "render:lesson25:reels": "remotion render RoleBehaviorLesson25Reels out/lesson-25/role-behavior-lesson-25-reels-1080x1920.mp4 --codec=h264",
+    "render:lesson26:reels": "remotion render ConstrainingPromptsLesson26Reels out/lesson-26/constraining-prompts-lesson-26-reels-1080x1920.mp4 --codec=h264"
   },
   "allowScripts": {
     "esbuild": false

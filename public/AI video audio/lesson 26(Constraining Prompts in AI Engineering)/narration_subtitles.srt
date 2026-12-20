@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:14,000
+তুমি কি কখনো লক্ষ্য করেছ, AI-কে একটি সাধারণ Instruction দিলে সে অনেক সময় প্রয়োজনের বাইরেও উত্তর দিতে শুরু করে? এই সমস্যার সমাধানে Prompt Engineering-এর একটি গুরুত্বপূর্ণ Technique হলো Constraining Prompts।
+
+2
+00:00:14,000 --> 00:00:28,000
+Constraining Prompts হলো এমন একটি Technique, যেখানে আমরা LLM-এর জন্য নির্দিষ্ট Rules, Boundaries এবং Limitations তৈরি করি। অর্থাৎ AI কী করতে পারবে এবং কী করতে পারবে না, তা স্পষ্টভাবে নির্ধারণ করে দিই।
+
+3
+00:00:28,000 --> 00:00:44,000
+ধরো, তুমি একটি E-commerce Customer Support Chatbot তৈরি করছ। তুমি চাও, AI শুধু Product, Order, Payment এবং Delivery সম্পর্কিত প্রশ্নের উত্তর দেবে। অন্য কোনো বিষয়ে উত্তর দেবে না। এটিই হলো Scope Constraint।
+
+4
+00:00:44,000 --> 00:01:00,000
+Constraining Prompts-এর বিভিন্ন ধরন রয়েছে। যেমন Scope Constraint, Length Constraint, Format Constraint, Behavioral Constraint, Input Constraint এবং Output Constraint। প্রতিটি Constraint AI-এর কাজকে একটি নির্দিষ্ট সীমার মধ্যে রাখে।
+
+5
+00:01:00,000 --> 00:01:17,000
+উদাহরণ হিসেবে System Prompt-এ লিখতে পারো, Always respond in Bangla, Keep responses under 100 words এবং Return valid JSON only। এর মাধ্যমে AI-এর Language, Response Length এবং Output Format নিয়ন্ত্রণ করা যায়।
+
+6
+00:01:17,000 --> 00:01:29,000
+একজন AI Engineer হিসেবে তুমি এই Technique ব্যবহার করতে পারবে Customer Support Bot, AI Code Assistant, Resume Analyzer এবং Content Generator-এর মতো বাস্তব Software Application-এ।
+
+7
+00:01:29,000 --> 00:01:43,000
+তবে মনে রাখবে, শুধু Prompt Constraint দিলেই AI সম্পূর্ণ Secure বা Accurate হয় না। Production Application-এ Input Validation, Output Validation, Guardrails এবং Server-side Business Rules ব্যবহার করতে হবে।
+
+8
+00:01:43,000 --> 00:01:57,000
+একজন দক্ষ AI Engineer শুধু AI-কে কাজ করতে শেখান না, বরং কীভাবে নির্দিষ্ট Rules এবং Boundaries মেনে কাজ করতে হবে, সেটাও Design করেন। এটাই Reliable AI Application তৈরির গুরুত্বপূর্ণ একটি ধাপ।
+
