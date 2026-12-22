@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:12,000
+ধরো, তুমি ChatGPT-কে কোনো Example না দিয়েই একটি কাজ করতে বললে। তারপরও AI সঠিক উত্তর দিয়ে দিল! কিন্তু কীভাবে? আজ আমরা শিখব Zero-Shot Prompting।
+
+2
+00:00:12,000 --> 00:00:26,000
+Zero-Shot Prompting হলো একটি Prompt Engineering Technique। এখানে Large Language Model বা LLM-কে কোনো নির্দিষ্ট Task সম্পন্ন করার জন্য আগে থেকে কোনো Example দেওয়া হয় না। শুধু একটি Instruction দেওয়া হয়।
+
+3
+00:00:26,000 --> 00:00:40,000
+ধরো, তুমি AI-কে বললে, Classify the sentiment of this sentence। I love learning Artificial Intelligence। এখানে কোনো Example দেওয়া হয়নি। AI নিজেই বুঝতে পারছে Sentence-টি Positive Sentiment প্রকাশ করছে।
+
+4
+00:00:40,000 --> 00:00:52,000
+এখন প্রশ্ন হলো, AI কীভাবে Example ছাড়াই উত্তর দেয়? কারণ Large Language Model Pre-training Phase-এ বিপুল পরিমাণ Text Data থেকে Language Pattern এবং Context শিখে রাখে।
+
+5
+00:00:52,000 --> 00:01:04,000
+Zero-Shot এবং Few-Shot Prompting-এর মধ্যে পার্থক্য হলো Example। Zero-Shot-এ কোনো Example দেওয়া হয় না। কিন্তু Few-Shot-এ Model-কে কয়েকটি Example দেওয়া হয়, যাতে সে সেই Pattern অনুসরণ করতে পারে।
+
+6
+00:01:04,000 --> 00:01:14,000
+AI Engineering-এ Zero-Shot Prompting ব্যবহার করা যায় Sentiment Analysis, Text Classification, Translation এবং Text Summarization-এর মতো বিভিন্ন কাজে।
+
+7
+00:01:14,000 --> 00:01:25,000
+মনে রাখবে, Zero-Shot Prompting মানে AI আগে কিছুই শেখেনি, এমন নয়। বরং নির্দিষ্ট Task-এর জন্য তাকে কোনো Example দেওয়া হয়নি। পরবর্তী Lesson-এ আমরা শিখব Few-Shot Prompting।
+

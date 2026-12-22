@@ -1,0 +1,77 @@
+{
+  "title": "Zero-Shot Prompting Explained",
+  "generatedWith": "Google Gemini 3.8 Flash TTS",
+  "totalScenes": 7,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Scene 1",
+      "fileName": "scene_01_curious_scene_1.wav",
+      "emotion": "Curious",
+      "targetDuration": 10,
+      "actualDuration": 12,
+      "narration": "ধরো, তুমি ChatGPT-কে কোনো Example না দিয়েই একটি কাজ করতে বললে। তারপরও AI সঠিক উত্তর দিয়ে দিল! কিন্তু কীভাবে? আজ আমরা শিখব Zero-Shot Prompting।",
+      "generated": true
+    },
+    {
+      "scene": 2,
+      "title": "Scene 2",
+      "fileName": "scene_02_explanatory_scene_2.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 12,
+      "actualDuration": 14,
+      "narration": "Zero-Shot Prompting হলো একটি Prompt Engineering Technique। এখানে Large Language Model বা LLM-কে কোনো নির্দিষ্ট Task সম্পন্ন করার জন্য আগে থেকে কোনো Example দেওয়া হয় না। শুধু একটি Instruction দেওয়া হয়।",
+      "generated": true
+    },
+    {
+      "scene": 3,
+      "title": "Scene 3",
+      "fileName": "scene_03_demonstrative_scene_3.wav",
+      "emotion": "Demonstrative",
+      "targetDuration": 12,
+      "actualDuration": 14,
+      "narration": "ধরো, তুমি AI-কে বললে, Classify the sentiment of this sentence। I love learning Artificial Intelligence। এখানে কোনো Example দেওয়া হয়নি। AI নিজেই বুঝতে পারছে Sentence-টি Positive Sentiment প্রকাশ করছে।",
+      "generated": true
+    },
+    {
+      "scene": 4,
+      "title": "Scene 4",
+      "fileName": "scene_04_analytical_scene_4.wav",
+      "emotion": "Analytical",
+      "targetDuration": 12,
+      "actualDuration": 12,
+      "narration": "এখন প্রশ্ন হলো, AI কীভাবে Example ছাড়াই উত্তর দেয়? কারণ Large Language Model Pre-training Phase-এ বিপুল পরিমাণ Text Data থেকে Language Pattern এবং Context শিখে রাখে।",
+      "generated": true
+    },
+    {
+      "scene": 5,
+      "title": "Scene 5",
+      "fileName": "scene_05_educational_scene_5.wav",
+      "emotion": "Educational",
+      "targetDuration": 12,
+      "actualDuration": 12,
+      "narration": "Zero-Shot এবং Few-Shot Prompting-এর মধ্যে পার্থক্য হলো Example। Zero-Shot-এ কোনো Example দেওয়া হয় না। কিন্তু Few-Shot-এ Model-কে কয়েকটি Example দেওয়া হয়, যাতে সে সেই Pattern অনুসরণ করতে পারে।",
+      "generated": true
+    },
+    {
+      "scene": 6,
+      "title": "Scene 6",
+      "fileName": "scene_06_engaging_scene_6.wav",
+      "emotion": "Engaging",
+      "targetDuration": 10,
+      "actualDuration": 10,
+      "narration": "AI Engineering-এ Zero-Shot Prompting ব্যবহার করা যায় Sentiment Analysis, Text Classification, Translation এবং Text Summarization-এর মতো বিভিন্ন কাজে।",
+      "generated": true
+    },
+    {
+      "scene": 7,
+      "title": "Scene 7",
+      "fileName": "scene_07_inspirational_scene_7.wav",
+      "emotion": "Inspirational",
+      "targetDuration": 10,
+      "actualDuration": 11,
+      "narration": "মনে রাখবে, Zero-Shot Prompting মানে AI আগে কিছুই শেখেনি, এমন নয়। বরং নির্দিষ্ট Task-এর জন্য তাকে কোনো Example দেওয়া হয়নি। পরবর্তী Lesson-এ আমরা শিখব Few-Shot Prompting।",
+      "generated": true
+    }
+  ]
+}

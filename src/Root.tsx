@@ -1,4 +1,12 @@
 import { Composition, Folder } from "remotion";
+import { ZeroShotPromptingLesson28Video } from "./videos/zero-shot-prompting-lesson-28/ZeroShotPromptingLesson28Video";
+import {
+  ZS28_FPS,
+  ZS28_HEIGHT,
+  ZS28_TOTAL_FRAMES,
+  ZS28_WIDTH,
+  zeroShotPromptingLesson28Schema,
+} from "./videos/zero-shot-prompting-lesson-28/config";
 import { StructuredOutputsLesson27Video } from "./videos/structured-outputs-lesson-27/StructuredOutputsLesson27Video";
 import {
   SO27_FPS,
@@ -377,6 +385,23 @@ import { Title } from "./videos/hello-world/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Zero-Shot-Prompting-Lesson-28">
+        <Composition
+          id="ZeroShotPromptingLesson28Reels"
+          component={ZeroShotPromptingLesson28Video}
+          schema={zeroShotPromptingLesson28Schema}
+          defaultProps={{
+            hasVoiceover: true,
+            hasSfx: true,
+            showSubtitles: true,
+            showSafeZoneGuides: false,
+          }}
+          durationInFrames={ZS28_TOTAL_FRAMES}
+          fps={ZS28_FPS}
+          width={ZS28_WIDTH}
+          height={ZS28_HEIGHT}
+        />
+      </Folder>
       <Folder name="Structured-Outputs-Lesson-27">
         <Composition
           id="StructuredOutputsLesson27Reels"
