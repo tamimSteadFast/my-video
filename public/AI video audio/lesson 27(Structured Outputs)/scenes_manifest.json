@@ -1,0 +1,87 @@
+{
+  "title": "What is Structured Outputs in AI Engineering?",
+  "generatedWith": "Google Gemini 3.8 Flash TTS",
+  "totalScenes": 8,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Scene 1",
+      "fileName": "scene_01_curious_scene_1.wav",
+      "emotion": "Curious",
+      "targetDuration": 12,
+      "actualDuration": 15,
+      "narration": "ধরো, তুমি একটি AI Application তৈরি করছ। সেখানে User একটি প্রশ্ন করল এবং তুমি চাচ্ছ AI নির্দিষ্ট Format-এ উত্তর দিক। কিন্তু AI যদি প্রতিবার ভিন্নভাবে উত্তর দেয়, তাহলে Backend-এর জন্য সেই Data Process করা কঠিন হয়ে যাবে।",
+      "generated": true
+    },
+    {
+      "scene": 2,
+      "title": "Scene 2",
+      "fileName": "scene_02_explanatory_scene_2.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 15,
+      "actualDuration": 14,
+      "narration": "এই সমস্যার একটি গুরুত্বপূর্ণ সমাধান হলো Structured Outputs। Structured Outputs এমন একটি পদ্ধতি, যার মাধ্যমে আমরা Large Language Model-কে নির্দিষ্ট Data Structure অনুসরণ করে Response তৈরি করতে নির্দেশ দিতে পারি।",
+      "generated": true
+    },
+    {
+      "scene": 3,
+      "title": "Scene 3",
+      "fileName": "scene_03_educational_scene_3.wav",
+      "emotion": "Educational",
+      "targetDuration": 15,
+      "actualDuration": 12,
+      "narration": "আমরা সাধারণত Natural Language-এ AI-এর কাছ থেকে উত্তর পাই। কিন্তু Software Application-এর জন্য অনেক সময় JSON, XML অথবা অন্য কোনো Machine-readable Format প্রয়োজন হয়।",
+      "generated": true
+    },
+    {
+      "scene": 4,
+      "title": "Scene 4",
+      "fileName": "scene_04_analytical_scene_4.wav",
+      "emotion": "Analytical",
+      "targetDuration": 15,
+      "actualDuration": 16,
+      "narration": "ধরো, একজন User বলল, আমি বারোশো ডলারের মধ্যে একটি iPhone কিনতে চাই। AI যদি সাধারণ Text Return করে, তাহলে Backend-কে অতিরিক্ত Processing করতে হবে। কিন্তু JSON Return করলে Product, Category এবং Maximum Budget সহজেই Extract করা সম্ভব।",
+      "generated": true
+    },
+    {
+      "scene": 5,
+      "title": "Scene 5",
+      "fileName": "scene_05_explanatory_scene_5.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 15,
+      "actualDuration": 14,
+      "narration": "Structured Output তৈরি করার জন্য প্রথমে আমাদের Expected Data Structure Define করতে হয়। এরপর System Prompt অথবা JSON Schema দিয়ে AI-কে নির্দেশ দিতে হয়। সবশেষে Backend-এ Output Validate করতে হয়।",
+      "generated": true
+    },
+    {
+      "scene": 6,
+      "title": "Scene 6",
+      "fileName": "scene_06_technical_scene_6.wav",
+      "emotion": "Technical",
+      "targetDuration": 15,
+      "actualDuration": 14,
+      "narration": "Production-level AI Application-এ শুধু Prompt-এর উপর নির্ভর করা উচিত নয়। সম্ভব হলে Native Structured Output এবং JSON Schema Enforcement ব্যবহার করতে হবে। পাশাপাশি Pydantic অথবা Zod দিয়ে Data Validation করতে হবে।",
+      "generated": true
+    },
+    {
+      "scene": 7,
+      "title": "Scene 7",
+      "fileName": "scene_07_engaging_scene_7.wav",
+      "emotion": "Engaging",
+      "targetDuration": 15,
+      "actualDuration": 15,
+      "narration": "Structured Outputs ব্যবহার হয় AI Agents, Data Extraction, API Integration এবং Workflow Automation-এর মতো গুরুত্বপূর্ণ জায়গায়। বিশেষ করে যখন AI-এর Response সরাসরি অন্য Software System-এ ব্যবহার করতে হয়।",
+      "generated": true
+    },
+    {
+      "scene": 8,
+      "title": "Scene 8",
+      "fileName": "scene_08_inspirational_scene_8.wav",
+      "emotion": "Inspirational",
+      "targetDuration": 12,
+      "actualDuration": 14,
+      "narration": "একজন AI Engineer হিসেবে আমাদের লক্ষ্য শুধু AI থেকে উত্তর পাওয়া নয়। বরং সেই উত্তরকে Structured, Predictable এবং Machine-readable করে বাস্তব Software Application-এ ব্যবহার করা। এটাই Structured Outputs-এর মূল শক্তি।",
+      "generated": true
+    }
+  ]
+}

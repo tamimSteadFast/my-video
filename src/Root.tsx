@@ -1,4 +1,12 @@
 import { Composition, Folder } from "remotion";
+import { StructuredOutputsLesson27Video } from "./videos/structured-outputs-lesson-27/StructuredOutputsLesson27Video";
+import {
+  SO27_FPS,
+  SO27_HEIGHT,
+  SO27_TOTAL_FRAMES,
+  SO27_WIDTH,
+  structuredOutputsLesson27Schema,
+} from "./videos/structured-outputs-lesson-27/config";
 import { ConstrainingPromptsLesson26Video } from "./videos/constraining-prompts-lesson-26/ConstrainingPromptsLesson26Video";
 import {
   CP26_FPS,
@@ -369,6 +377,23 @@ import { Title } from "./videos/hello-world/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Structured-Outputs-Lesson-27">
+        <Composition
+          id="StructuredOutputsLesson27Reels"
+          component={StructuredOutputsLesson27Video}
+          schema={structuredOutputsLesson27Schema}
+          defaultProps={{
+            hasVoiceover: true,
+            hasSfx: true,
+            showSubtitles: true,
+            showSafeZoneGuides: false,
+          }}
+          durationInFrames={SO27_TOTAL_FRAMES}
+          fps={SO27_FPS}
+          width={SO27_WIDTH}
+          height={SO27_HEIGHT}
+        />
+      </Folder>
       <Folder name="Constraining-Prompts-Lesson-26">
         <Composition
           id="ConstrainingPromptsLesson26Reels"

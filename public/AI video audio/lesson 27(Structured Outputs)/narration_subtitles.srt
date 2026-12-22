@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:15,000
+ধরো, তুমি একটি AI Application তৈরি করছ। সেখানে User একটি প্রশ্ন করল এবং তুমি চাচ্ছ AI নির্দিষ্ট Format-এ উত্তর দিক। কিন্তু AI যদি প্রতিবার ভিন্নভাবে উত্তর দেয়, তাহলে Backend-এর জন্য সেই Data Process করা কঠিন হয়ে যাবে।
+
+2
+00:00:15,000 --> 00:00:29,000
+এই সমস্যার একটি গুরুত্বপূর্ণ সমাধান হলো Structured Outputs। Structured Outputs এমন একটি পদ্ধতি, যার মাধ্যমে আমরা Large Language Model-কে নির্দিষ্ট Data Structure অনুসরণ করে Response তৈরি করতে নির্দেশ দিতে পারি।
+
+3
+00:00:29,000 --> 00:00:41,000
+আমরা সাধারণত Natural Language-এ AI-এর কাছ থেকে উত্তর পাই। কিন্তু Software Application-এর জন্য অনেক সময় JSON, XML অথবা অন্য কোনো Machine-readable Format প্রয়োজন হয়।
+
+4
+00:00:41,000 --> 00:00:57,000
+ধরো, একজন User বলল, আমি বারোশো ডলারের মধ্যে একটি iPhone কিনতে চাই। AI যদি সাধারণ Text Return করে, তাহলে Backend-কে অতিরিক্ত Processing করতে হবে। কিন্তু JSON Return করলে Product, Category এবং Maximum Budget সহজেই Extract করা সম্ভব।
+
+5
+00:00:57,000 --> 00:01:11,000
+Structured Output তৈরি করার জন্য প্রথমে আমাদের Expected Data Structure Define করতে হয়। এরপর System Prompt অথবা JSON Schema দিয়ে AI-কে নির্দেশ দিতে হয়। সবশেষে Backend-এ Output Validate করতে হয়।
+
+6
+00:01:11,000 --> 00:01:25,000
+Production-level AI Application-এ শুধু Prompt-এর উপর নির্ভর করা উচিত নয়। সম্ভব হলে Native Structured Output এবং JSON Schema Enforcement ব্যবহার করতে হবে। পাশাপাশি Pydantic অথবা Zod দিয়ে Data Validation করতে হবে।
+
+7
+00:01:25,000 --> 00:01:40,000
+Structured Outputs ব্যবহার হয় AI Agents, Data Extraction, API Integration এবং Workflow Automation-এর মতো গুরুত্বপূর্ণ জায়গায়। বিশেষ করে যখন AI-এর Response সরাসরি অন্য Software System-এ ব্যবহার করতে হয়।
+
+8
+00:01:40,000 --> 00:01:54,000
+একজন AI Engineer হিসেবে আমাদের লক্ষ্য শুধু AI থেকে উত্তর পাওয়া নয়। বরং সেই উত্তরকে Structured, Predictable এবং Machine-readable করে বাস্তব Software Application-এ ব্যবহার করা। এটাই Structured Outputs-এর মূল শক্তি।
+
