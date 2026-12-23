@@ -1,4 +1,13 @@
-import { Composition, Folder } from "remotion";
+import { Composition, Folder, Still } from "remotion";
+import { FewShotPromptingLesson29Video } from "./videos/few-shot-prompting-lesson-29/FewShotPromptingLesson29Video";
+import { FewShotPromptingLesson29Thumbnail } from "./videos/few-shot-prompting-lesson-29/FewShotPromptingLesson29Thumbnail";
+import {
+  FS29_FPS,
+  FS29_HEIGHT,
+  FS29_TOTAL_FRAMES,
+  FS29_WIDTH,
+  fewShotPromptingLesson29Schema,
+} from "./videos/few-shot-prompting-lesson-29/config";
 import { ZeroShotPromptingLesson28Video } from "./videos/zero-shot-prompting-lesson-28/ZeroShotPromptingLesson28Video";
 import {
   ZS28_FPS,
@@ -385,6 +394,30 @@ import { Title } from "./videos/hello-world/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Few-Shot-Prompting-Lesson-29">
+        <Composition
+          id="FewShotPromptingLesson29Reels"
+          component={FewShotPromptingLesson29Video}
+          schema={fewShotPromptingLesson29Schema}
+          defaultProps={{
+            hasVoiceover: true,
+            hasBgm: true,
+            hasSfx: true,
+            showSubtitles: true,
+            showSafeZoneGuides: false,
+          }}
+          durationInFrames={FS29_TOTAL_FRAMES}
+          fps={FS29_FPS}
+          width={FS29_WIDTH}
+          height={FS29_HEIGHT}
+        />
+        <Still
+          id="FewShotPromptingLesson29Thumbnail"
+          component={FewShotPromptingLesson29Thumbnail}
+          width={FS29_WIDTH}
+          height={FS29_HEIGHT}
+        />
+      </Folder>
       <Folder name="Zero-Shot-Prompting-Lesson-28">
         <Composition
           id="ZeroShotPromptingLesson28Reels"

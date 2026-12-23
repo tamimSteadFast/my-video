@@ -1,0 +1,67 @@
+{
+  "title": "AI-কে বারবার বুঝিয়েও লাভ হচ্ছে না? Example দিয়েই শেখাও | Few-Shot Prompting",
+  "generatedWith": "Google Gemini 3.8 Flash TTS",
+  "totalScenes": 6,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Scene 1",
+      "fileName": "scene_01_curious_scene_1.wav",
+      "emotion": "Curious",
+      "targetDuration": 8,
+      "actualDuration": 6,
+      "narration": "AI-কে বারবার instruction দিয়েও কি expected output পাচ্ছো না? তাহলে একটা technique তোমার কাজে আসবে।",
+      "generated": true
+    },
+    {
+      "scene": 2,
+      "title": "Scene 2",
+      "fileName": "scene_02_explanatory_scene_2.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 8,
+      "actualDuration": 7,
+      "narration": "এর নাম Few-Shot Prompting। এখানে AI-কে instruction দেওয়ার পাশাপাশি কয়েকটি সঠিক example দেখানো হয়।",
+      "generated": true
+    },
+    {
+      "scene": 3,
+      "title": "Scene 3",
+      "fileName": "scene_03_educational_scene_3.wav",
+      "emotion": "Educational",
+      "targetDuration": 8,
+      "actualDuration": 7,
+      "narration": "এই examples দেখে AI input এবং output-এর pattern বুঝে নতুন input-এর জন্য response তৈরি করে।",
+      "generated": true
+    },
+    {
+      "scene": 4,
+      "title": "Scene 4",
+      "fileName": "scene_04_confident_scene_4.wav",
+      "emotion": "Confident",
+      "targetDuration": 8,
+      "actualDuration": 8,
+      "narration": "ধরো, customer feedback classify করবে। Amazing service মানে Positive, আর Bad product মানে Negative।",
+      "generated": true
+    },
+    {
+      "scene": 5,
+      "title": "Scene 5",
+      "fileName": "scene_05_excited_scene_5.wav",
+      "emotion": "Excited",
+      "targetDuration": 8,
+      "actualDuration": 6,
+      "narration": "এখন নতুন feedback দিলে AI আগের examples অনুসরণ করে Positive অথবা Negative output দিতে পারে।",
+      "generated": true
+    },
+    {
+      "scene": 6,
+      "title": "Scene 6",
+      "fileName": "scene_06_engaging_scene_6.wav",
+      "emotion": "Engaging",
+      "targetDuration": 8,
+      "actualDuration": 8,
+      "narration": "মনে রেখো, examples হতে হবে consistent। এবার বলো, তোমার application-এ কোথায় এটি ব্যবহার করবে? এমন আরও শিখতে Follow করো।",
+      "generated": true
+    }
+  ]
+}
