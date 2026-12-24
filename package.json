@@ -80,7 +80,9 @@
     "render:lesson27:reels": "remotion render StructuredOutputsLesson27Reels out/lesson-27/structured-outputs-lesson-27-reels-1080x1920.mp4 --codec=h264",
     "render:lesson28:reels": "remotion render ZeroShotPromptingLesson28Reels out/lesson-28/zero-shot-prompting-lesson-28-reels-1080x1920.mp4 --codec=h264",
     "render:lesson29:reels": "remotion render FewShotPromptingLesson29Reels out/lesson-29/few-shot-prompting-lesson-29-reels-1080x1920.mp4 --codec=h264",
-    "render:lesson29:thumbnail": "remotion still FewShotPromptingLesson29Thumbnail out/lesson-29/few-shot-prompting-lesson-29-thumbnail-1080x1920.png"
+    "render:lesson29:thumbnail": "remotion still FewShotPromptingLesson29Thumbnail out/lesson-29/few-shot-prompting-lesson-29-thumbnail-1080x1920.png",
+    "render:lesson30:reels": "remotion render ReActPromptingLesson30Reels out/lesson-30/react-prompting-lesson-30-reels-1080x1920.mp4 --codec=h264",
+    "render:lesson30:thumbnail": "remotion still ReActPromptingLesson30Thumbnail out/lesson-30/react-prompting-lesson-30-thumbnail-1080x1920.png"
   },
   "allowScripts": {
     "esbuild": false

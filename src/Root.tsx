@@ -1,4 +1,13 @@
 import { Composition, Folder, Still } from "remotion";
+import { ReActPromptingLesson30Video } from "./videos/react-prompting-lesson-30/ReActPromptingLesson30Video";
+import { ReActPromptingLesson30Thumbnail } from "./videos/react-prompting-lesson-30/ReActPromptingLesson30Thumbnail";
+import {
+  RA30_FPS,
+  RA30_HEIGHT,
+  RA30_TOTAL_FRAMES,
+  RA30_WIDTH,
+  reactPromptingLesson30Schema,
+} from "./videos/react-prompting-lesson-30/config";
 import { FewShotPromptingLesson29Video } from "./videos/few-shot-prompting-lesson-29/FewShotPromptingLesson29Video";
 import { FewShotPromptingLesson29Thumbnail } from "./videos/few-shot-prompting-lesson-29/FewShotPromptingLesson29Thumbnail";
 import {
@@ -394,6 +403,30 @@ import { Title } from "./videos/hello-world/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="ReAct-Prompting-Lesson-30">
+        <Composition
+          id="ReActPromptingLesson30Reels"
+          component={ReActPromptingLesson30Video}
+          schema={reactPromptingLesson30Schema}
+          defaultProps={{
+            hasVoiceover: true,
+            hasBgm: true,
+            hasSfx: true,
+            showSubtitles: true,
+            showSafeZoneGuides: false,
+          }}
+          durationInFrames={RA30_TOTAL_FRAMES}
+          fps={RA30_FPS}
+          width={RA30_WIDTH}
+          height={RA30_HEIGHT}
+        />
+        <Still
+          id="ReActPromptingLesson30Thumbnail"
+          component={ReActPromptingLesson30Thumbnail}
+          width={RA30_WIDTH}
+          height={RA30_HEIGHT}
+        />
+      </Folder>
       <Folder name="Few-Shot-Prompting-Lesson-29">
         <Composition
           id="FewShotPromptingLesson29Reels"

@@ -1,0 +1,67 @@
+{
+  "title": "ReAct Prompting",
+  "generatedWith": "Google Gemini 3.8 Flash TTS",
+  "totalScenes": 6,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Scene 1",
+      "fileName": "scene_01_curious_scene_1.wav",
+      "emotion": "Curious",
+      "targetDuration": 7,
+      "actualDuration": 5,
+      "narration": "AI শুধু উত্তর দেয় কেন? এবার তাকে দিয়ে বাইরের Tools ব্যবহার করে কাজ করিয়ে নিন!",
+      "generated": true
+    },
+    {
+      "scene": 2,
+      "title": "Scene 2",
+      "fileName": "scene_02_explanatory_scene_2.wav",
+      "emotion": "Explanatory",
+      "targetDuration": 8,
+      "actualDuration": 7,
+      "narration": "ReAct মানে Reason and Act। এখানে AI চিন্তা করে, প্রয়োজন অনুযায়ী External Tools ব্যবহার করে।",
+      "generated": true
+    },
+    {
+      "scene": 3,
+      "title": "Scene 3",
+      "fileName": "scene_03_engaging_scene_3.wav",
+      "emotion": "Engaging",
+      "targetDuration": 8,
+      "actualDuration": 5,
+      "narration": "ধরুন, ঢাকার Weather জানতে চান। AI প্রথমে বুঝবে, তার Live Weather Data প্রয়োজন।",
+      "generated": true
+    },
+    {
+      "scene": 4,
+      "title": "Scene 4",
+      "fileName": "scene_04_analytical_scene_4.wav",
+      "emotion": "Analytical",
+      "targetDuration": 8,
+      "actualDuration": 6,
+      "narration": "এরপর Weather API Call করবে, Result পর্যবেক্ষণ করবে এবং পাওয়া Data বিশ্লেষণ করবে।",
+      "generated": true
+    },
+    {
+      "scene": 5,
+      "title": "Scene 5",
+      "fileName": "scene_05_confident_scene_5.wav",
+      "emotion": "Confident",
+      "targetDuration": 8,
+      "actualDuration": 7,
+      "narration": "এভাবেই Reason, Action এবং Observation Loop অনুসরণ করে AI জটিল কাজ সম্পন্ন করতে পারে।",
+      "generated": true
+    },
+    {
+      "scene": 6,
+      "title": "Scene 6",
+      "fileName": "scene_06_encouraging_scene_6.wav",
+      "emotion": "Encouraging",
+      "targetDuration": 7,
+      "actualDuration": 5,
+      "narration": "এটাই ReAct Prompting! এমন আরও AI Engineering শিখতে Follow করুন AI শিখি।",
+      "generated": true
+    }
+  ]
+}
