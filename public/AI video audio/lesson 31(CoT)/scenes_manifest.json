@@ -1,0 +1,67 @@
+{
+  "title": "Chain-of-Thought Prompting: AI-কে ধাপে ধাপে সমস্যা সমাধান শেখানো",
+  "generatedWith": "Google Gemini 3.8 Flash TTS",
+  "totalScenes": 6,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Scene 1",
+      "fileName": "scene_01_curious_scene_1.wav",
+      "emotion": "Curious",
+      "targetDuration": 8,
+      "actualDuration": 8,
+      "narration": "AI উত্তর দেয়, কিন্তু মাঝের হিসাবটাই যদি ভুল হয়? এই সমস্যার সমাধানে কাজে আসে Chain-of-Thought Prompting।",
+      "generated": true
+    },
+    {
+      "scene": 2,
+      "title": "Scene 2",
+      "fileName": "scene_02_explaining_scene_2.wav",
+      "emotion": "Explaining",
+      "targetDuration": 8,
+      "actualDuration": 6,
+      "narration": "এখানে AI-কে সরাসরি উত্তর না দিয়ে সমস্যাটিকে ছোট ছোট ধাপে সমাধান করতে বলা হয়।",
+      "generated": true
+    },
+    {
+      "scene": 3,
+      "title": "Scene 3",
+      "fileName": "scene_03_confident_scene_3.wav",
+      "emotion": "Confident",
+      "targetDuration": 8,
+      "actualDuration": 6,
+      "narration": "ধরো, একশ বিশ ডলারের পণ্যে পঁচিশ শতাংশ Discount। প্রথমে Discount হিসাব করবে।",
+      "generated": true
+    },
+    {
+      "scene": 4,
+      "title": "Scene 4",
+      "fileName": "scene_04_focused_scene_4.wav",
+      "emotion": "Focused",
+      "targetDuration": 8,
+      "actualDuration": 7,
+      "narration": "একশ বিশের পঁচিশ শতাংশ মানে ত্রিশ ডলার। এবার মূল দাম থেকে ত্রিশ বাদ দিলে থাকে নব্বই ডলার।",
+      "generated": true
+    },
+    {
+      "scene": 5,
+      "title": "Scene 5",
+      "fileName": "scene_05_educational_scene_5.wav",
+      "emotion": "Educational",
+      "targetDuration": 8,
+      "actualDuration": 7,
+      "narration": "এভাবে intermediate steps যাচাই করা যায়। তবে মনে রেখো, AI-এর প্রতিটি reasoning সঠিক নাও হতে পারে।",
+      "generated": true
+    },
+    {
+      "scene": 6,
+      "title": "Scene 6",
+      "fileName": "scene_06_engaging_scene_6.wav",
+      "emotion": "Engaging",
+      "targetDuration": 8,
+      "actualDuration": 8,
+      "narration": "তুমিও কি AI-কে শুধু উত্তর নয়, ধাপে ধাপে সমাধান করতে বলো? কমেন্টে জানাও। এমন AI Engineering শিখতে Follow করো।",
+      "generated": true
+    }
+  ]
+}
