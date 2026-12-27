@@ -1,4 +1,13 @@
 import { Composition, Folder, Still } from "remotion";
+import { FunctionCallingLesson31Video } from "./videos/function-calling-lesson-31/FunctionCallingLesson31Video";
+import { FunctionCallingLesson31Thumbnail } from "./videos/function-calling-lesson-31/FunctionCallingLesson31Thumbnail";
+import {
+  FC31_FPS,
+  FC31_HEIGHT,
+  FC31_TOTAL_FRAMES,
+  FC31_WIDTH,
+  functionCallingLesson31Schema,
+} from "./videos/function-calling-lesson-31/config";
 import { CoTPromptingLesson31Video } from "./videos/cot-prompting-lesson-31/CoTPromptingLesson31Video";
 import { CoTPromptingLesson31Thumbnail } from "./videos/cot-prompting-lesson-31/CoTPromptingLesson31Thumbnail";
 import {
@@ -412,6 +421,30 @@ import { Title } from "./videos/hello-world/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Function-Calling-Lesson-31">
+        <Composition
+          id="FunctionCallingLesson31Reels"
+          component={FunctionCallingLesson31Video}
+          schema={functionCallingLesson31Schema}
+          defaultProps={{
+            hasVoiceover: true,
+            hasBgm: true,
+            hasSfx: true,
+            showSubtitles: true,
+            showSafeZoneGuides: false,
+          }}
+          durationInFrames={FC31_TOTAL_FRAMES}
+          fps={FC31_FPS}
+          width={FC31_WIDTH}
+          height={FC31_HEIGHT}
+        />
+        <Still
+          id="FunctionCallingLesson31Thumbnail"
+          component={FunctionCallingLesson31Thumbnail}
+          width={FC31_WIDTH}
+          height={FC31_HEIGHT}
+        />
+      </Folder>
       <Folder name="CoT-Prompting-Lesson-31">
         <Composition
           id="CoTPromptingLesson31Reels"

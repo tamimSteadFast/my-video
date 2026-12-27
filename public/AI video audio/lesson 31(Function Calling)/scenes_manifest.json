@@ -1,0 +1,67 @@
+{
+  "title": "Function Calling দিয়ে AI-কে কাজ করানো",
+  "generatedWith": "Google Gemini 3.8 Flash TTS",
+  "totalScenes": 6,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Scene 1",
+      "fileName": "scene_01_curious_scene_1.wav",
+      "emotion": "Curious",
+      "targetDuration": 8,
+      "actualDuration": 6,
+      "narration": "তোমার AI শুধু কথা বলে, কাজ করতে পারে না কেন? এর সমাধান হলো Function Calling!",
+      "generated": true
+    },
+    {
+      "scene": 2,
+      "title": "Scene 2",
+      "fileName": "scene_02_explaining_scene_2.wav",
+      "emotion": "Explaining",
+      "targetDuration": 8,
+      "actualDuration": 6,
+      "narration": "এটি LLM-কে External Tools এবং APIs ব্যবহারের নির্দেশনা তৈরি করতে সাহায্য করে।",
+      "generated": true
+    },
+    {
+      "scene": 3,
+      "title": "Scene 3",
+      "fileName": "scene_03_demonstrative_scene_3.wav",
+      "emotion": "Demonstrative",
+      "targetDuration": 8,
+      "actualDuration": 6,
+      "narration": "ধরো, তুমি বললে ঢাকার আবহাওয়া জানাও। AI তখন get_weather Function নির্বাচন করবে।",
+      "generated": true
+    },
+    {
+      "scene": 4,
+      "title": "Scene 4",
+      "fileName": "scene_04_confident_scene_4.wav",
+      "emotion": "Confident",
+      "targetDuration": 8,
+      "actualDuration": 7,
+      "narration": "এরপর Model প্রয়োজনীয় Arguments তৈরি করে। যেমন city Dhaka। কিন্তু এখানেই কাজ শেষ নয়!",
+      "generated": true
+    },
+    {
+      "scene": 5,
+      "title": "Scene 5",
+      "fileName": "scene_05_educational_scene_5.wav",
+      "emotion": "Educational",
+      "targetDuration": 8,
+      "actualDuration": 6,
+      "narration": "তোমার Application Function Execute করে API থেকে Data আনবে। Result আবার LLM-কে পাঠাবে।",
+      "generated": true
+    },
+    {
+      "scene": 6,
+      "title": "Scene 6",
+      "fileName": "scene_06_excited_scene_6.wav",
+      "emotion": "Excited",
+      "targetDuration": 8,
+      "actualDuration": 7,
+      "narration": "LLM এবার উত্তর দেবে। বুঝলে? এমন AI Engineering শিখতে Follow করো। তোমার AI-ও শুধু কথা বলবে না!",
+      "generated": true
+    }
+  ]
+}
